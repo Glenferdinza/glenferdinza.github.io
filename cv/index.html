@@ -117,13 +117,14 @@
       <div class="block-body">
         <article class="entry">
           <div class="entry-head">
-            <h3>SRGate PKM portal redesign <span class="at">PKM Center UNY</span></h3>
+            <h3>SRGate PKM portal <span class="at">PKM Center UNY</span></h3>
             <span class="when">2026</span>
           </div>
-          <p class="stack">React 19, Vite, Tailwind CSS v4, TanStack Query <a class="url" href="https://srgate.kemahasiswaan.uny.ac.id" target="_blank" rel="noopener">srgate.kemahasiswaan.uny.ac.id</a></p>
+          <p class="stack">React 19, Vite, Tailwind CSS v4, Laravel 10, Kafka, Firebase Cloud Messaging <a class="url" href="https://srgate.kemahasiswaan.uny.ac.id" target="_blank" rel="noopener">srgate.kemahasiswaan.uny.ac.id</a></p>
           <ul>
-            <li>Redesigned the student research portal for seven roles (admin, student, lecturer, reviewer, operator, delegator, PKMC division) and its landing page, without touching data flows.</li>
-            <li>Three-tone visual system, tables that turn into cards on phones, and transform/opacity-only motion so it stays smooth on entry-level Android devices.</li>
+            <li>Rebuilt the interface for seven roles (admin, student, lecturer, reviewer, operator, delegator, PKMC division) and the landing page: one visual system, tables that become expandable rows on phones, and transform/opacity-only motion for entry-level Android devices.</li>
+            <li>Added web push notifications with FCM: a push-worker service on the Kafka pipeline, devices stored per token (up to 20 per account) and removed on logout.</li>
+            <li>Built portal features: first-run guided tour, role switching, a pinnable sidebar, PKMC division routes for Timeline/FAQ and CSV export, and admin control over which Hibah Ide years students see, with feature tests.</li>
           </ul>
         </article>
 
