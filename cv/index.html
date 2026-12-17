@@ -1,129 +1,271 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
-
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>Glenferdinza - Curriculum Vitae</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Glenferdinza · CV</title>
+  <meta name="description" content="CV of Glenferdinza Aghis Asyadda Rayndika Efian, backend and full-stack engineer in Yogyakarta.">
+  <meta name="theme-color" content="#0C0A09">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="Glenferdinza · CV">
+  <meta property="og:description" content="Backend and full-stack engineer. Experience, projects and skills.">
+  <meta property="og:type" content="profile">
 
-  <!-- Theme & Cache Management -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=11">
+
   <script>
-    (function() {
-      const savedTheme = localStorage.getItem('theme') || 'dark';
-      document.documentElement.setAttribute('data-theme', savedTheme);
-      if ('serviceWorker' in navigator) {
-        navigator.serviceWorker.getRegistrations().then(function(registrations) {
-          for(let r of registrations) r.unregister();
-        });
-      }
-      if ('caches' in window) {
-        caches.keys().then(function(names) {
-          for (let n of names) caches.delete(n);
-        });
-      }
-    })();
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.getRegistrations().then(function (rs) { rs.forEach(function (r) { r.unregister(); }); });
+    }
   </script>
 
-  <!-- SEO & OpenGraph Meta Tags -->
-  <meta name="description" content="Official Curriculum Vitae of Glenferdinza — AI Engineer &amp; Systems Architect. View or download the latest version.">
-  <meta property="og:title" content="Glenferdinza - CV">
-  <meta property="og:description" content="Curriculum Vitae of Glenferdinza, AI Engineer &amp; Systems Architect.">
-  <meta property="og:type" content="website">
-
-  <!-- Google Fonts: IBM Plex Sans & IBM Plex Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=10">
-  <link rel="shortcut icon" href="favicon.svg?v=10">
-
-  <!-- Stylesheets -->
-  <link rel="stylesheet" href="style.css?v=10.0">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Serif:ital,wght@0,300;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=11">
 </head>
-
 <body>
-
-  <!-- Floating Navigation Header -->
-  <header class="navbar">
-    <div class="navbar-container">
-      <a href="https://asyaa.is-a.dev" class="nav-logo">
-        GLENFERDINZA <span class="logo-sub">/ CV</span>
-      </a>
-
-      <div class="nav-actions">
-        <a href="https://glen-dev.vercel.app" target="_blank" rel="noopener noreferrer" class="nav-btn btn-secondary">
-          Portfolio &nearr;
-        </a>
-        <a href="cv.pdf" download="Glenferdinza_CV.pdf" class="nav-btn btn-primary">
-          Download PDF
-        </a>
-        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme" title="Toggle theme">
-          <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="5"></circle>
-            <line x1="12" y1="1" x2="12" y2="3"></line>
-            <line x1="12" y1="21" x2="12" y2="23"></line>
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-            <line x1="1" y1="12" x2="3" y2="12"></line>
-            <line x1="21" y1="12" x2="23" y2="12"></line>
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-          </svg>
-          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
-        </button>
-      </div>
-    </div>
+  <header class="bar">
+    <a class="bar-name" href="../">&larr; Glenferdinza</a>
+    <nav class="bar-links" aria-label="CV actions">
+      <a class="pill" href="https://glen-dev.vercel.app" target="_blank" rel="noopener">Portfolio</a>
+      <button class="pill pill-solid" type="button" id="save-pdf">Save as PDF</button>
+    </nav>
   </header>
 
-  <!-- Main Viewer Content -->
-  <main class="viewer-container">
+  <main class="cv">
+    <header class="cv-head">
+      <p class="label">Curriculum vitae <span class="sep">/</span> updated Dec 2026</p>
+      <h1 class="cv-name">Glenferdinza Aghis Asyadda Rayndika Efian</h1>
+      <p class="cv-role">Backend &amp; full-stack engineer</p>
+      <ul class="cv-contact">
+        <li>Yogyakarta / Temanggung, Indonesia</li>
+        <li><a href="mailto:glenferdinza21@gmail.com">glenferdinza21@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/glenferdinza-efian" target="_blank" rel="noopener">linkedin.com/in/glenferdinza-efian</a></li>
+        <li><a href="https://github.com/Glenferdinza" target="_blank" rel="noopener">github.com/Glenferdinza</a></li>
+        <li><a href="https://glen-dev.vercel.app" target="_blank" rel="noopener">glen-dev.vercel.app</a></li>
+      </ul>
+    </header>
 
-    <!-- Desktop: Embedded PDF Document -->
-    <div class="pdf-wrapper desktop-only">
-      <div class="pdf-header-bar">
-        <div class="pdf-dots">
-          <span class="dot dot-red"></span>
-          <span class="dot dot-yellow"></span>
-          <span class="dot dot-green"></span>
-        </div>
-        <div class="pdf-title">glenferdinza_curriculum_vitae_2026.pdf</div>
-      </div>
-      <object data="cv.pdf#toolbar=0&navpanes=0&scrollbar=0" type="application/pdf" width="100%" height="100%" class="pdf-object">
-        <iframe src="cv.pdf#toolbar=0&navpanes=0&scrollbar=0" width="100%" height="100%" style="border: none;">
-          <p>Your browser does not support embedded PDF files. Please use the download button at the top to view the CV.</p>
-        </iframe>
-      </object>
-    </div>
-
-    <!-- Mobile: Minimal Clean Card -->
-    <div class="mobile-only mobile-card-wrapper">
-      <div class="cv-mobile-card">
-        <span class="card-badge">CURRICULUM VITAE</span>
-        <h1 class="candidate-name">Glenferdinza<span class="accent-dot">.</span></h1>
-        <p class="candidate-title">AI ENGINEER &amp; SYSTEMS ARCHITECT</p>
-        
-        <p class="card-desc">
-          Official Curriculum Vitae covering technical experience in production RAG systems, IoT mesh architectures, backend automation, and macroeconomic NLP.
+    <section class="block">
+      <h2 class="label">Summary</h2>
+      <div class="block-body">
+        <p class="summary">
+          Information Technology student at Universitas Negeri Yogyakarta (GPA 3.87) working on backend and full-stack systems.
+          Currently a full-stack intern on PurrStation, an IoT street-cat feeder that people watch live and feed from the web.
+          Hands-on with REST APIs (Node.js/Express, Laravel, Django, FastAPI), PostgreSQL and Prisma, Redis and BullMQ queues,
+          MQTT telemetry, React/Next.js interfaces and Docker deployments.
         </p>
-
-        <div class="card-buttons">
-          <a href="cv.pdf" download="Glenferdinza_CV.pdf" class="card-btn btn-primary">
-            Download Resume (PDF)
-          </a>
-          <a href="https://glen-dev.vercel.app/" target="_blank" rel="noopener noreferrer" class="card-btn btn-secondary">
-            Production Portfolio &nearr;
-          </a>
-        </div>
       </div>
-    </div>
+    </section>
 
+    <section class="block">
+      <h2 class="label">Experience</h2>
+      <div class="block-body">
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Full-Stack Developer Intern <span class="at">Berikan Protein Initiative · PurrStation</span></h3>
+            <span class="when">Nov 2026 – now</span>
+          </div>
+          <p class="stack">React 19, TanStack Start, Express, Prisma, PostgreSQL, BullMQ, Redis, MQTT, Socket.IO, ESP32-P4, Docker</p>
+          <ul>
+            <li>Ship features across the donor web app, the Express + Prisma API and the admin dashboard of a smart street-cat feeder with a live camera.</li>
+            <li>Built cat detection end to end: IR motion events over MQTT start the stream on demand, a YOLO11n ONNX service logs sightings, and favourites get push notifications with per-user daily caps.</li>
+            <li>Worked on DOKU and PayPal top-ups, feeding portions, per-feeder live chat, GPS-based feeder locations, and a dark theme with a guided onboarding tour for web and admin.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Backend Developer Intern <span class="at">PT Madana · Titian ERP</span></h3>
+            <span class="when">Aug – Oct 2026</span>
+          </div>
+          <p class="stack">Laravel 12, MySQL, Sanctum, Spatie RBAC, PHPUnit</p>
+          <ul>
+            <li>Built modular API-only Laravel 12 services: Sanctum access/refresh token rotation, multi-tenant active-entity switching and Spatie Teams RBAC middleware.</li>
+            <li>Implemented warehouse (stock opname, audit trail), front desk (Customer 360, AR aging, blacklist guard) and ledger reporting APIs (general ledger, trial balance, financial statements).</li>
+            <li>Hardened the API with login rate limits, IDOR and privilege checks and CSV formula sanitisation (CWE-1236), covered by PHPUnit feature and authorisation tests.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Academic Research Assistant <span class="at">Universitas Negeri Yogyakarta</span></h3>
+            <span class="when">Apr 2026 – now</span>
+          </div>
+          <p class="stack">Python, NLP, C++/Arduino, ESP32, LoRa</p>
+          <ul>
+            <li>Python pipelines for scheduled Bloomberg macroeconomic news scraping, text cleaning and sentiment modelling for BRICS currency forecasting.</li>
+            <li>ESP32 and LoRa firmware plus field stress tests for bit error rate and signal integrity.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Data Pipeline &amp; Automation Coordinator <span class="at">PKM Center &amp; Kemahasiswaan UNY</span></h3>
+            <span class="when">Apr 2025 – May 2026</span>
+          </div>
+          <ul>
+            <li>Python REST client and Selenium pipelines that validated, normalised and batch-uploaded 14,000+ student achievement records to Simkatmawa, alongside managing 700+ PKM proposals.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2 class="label">Projects</h2>
+      <div class="block-body">
+        <article class="entry">
+          <div class="entry-head">
+            <h3>SRGate PKM portal redesign <span class="at">PKM Center UNY</span></h3>
+            <span class="when">2026</span>
+          </div>
+          <p class="stack">React 19, Vite, Tailwind CSS v4, TanStack Query <a class="url" href="https://srgate.kemahasiswaan.uny.ac.id" target="_blank" rel="noopener">srgate.kemahasiswaan.uny.ac.id</a></p>
+          <ul>
+            <li>Redesigned the student research portal for seven roles (admin, student, lecturer, reviewer, operator, delegator, PKMC division) and its landing page, without touching data flows.</li>
+            <li>Three-tone visual system, tables that turn into cards on phones, and transform/opacity-only motion so it stays smooth on entry-level Android devices.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Tool Room &amp; Inventory ERP <span class="at">PT YPTI · Kembara Hackathon</span></h3>
+            <span class="when">2026</span>
+          </div>
+          <p class="stack">Next.js 16, React 19, TypeScript, Prisma, PostgreSQL 16, PWA, Electron, Docker</p>
+          <ul>
+            <li>Prisma schema and migrations on PostgreSQL 16 for 10+ models: QR-tagged tools, remaining tool life, two-way loans, shift handovers and an audit log.</li>
+            <li>Mobile-first PWA with camera and USB QR scanning, Excel import/export and an Electron build, deployed with Docker Compose, Caddy, Cloudflare Tunnel and daily pg_dump backups.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>SRGATE Trimmer <span class="at">Video &amp; audio clipping platform</span></h3>
+            <span class="when">2026</span>
+          </div>
+          <p class="stack">Next.js 16, Django 5, DRF, FFmpeg 7.1, yt-dlp, Docker, Nginx <a class="url" href="https://srgate.kemahasiswaan.uny.ac.id/trimmer/" target="_blank" rel="noopener">srgate.kemahasiswaan.uny.ac.id/trimmer</a></p>
+          <ul>
+            <li>Player and range slider kept in sync both ways, behind Google OAuth2 SSO for UNY accounts; Django + FFmpeg backend trims DASH/HLS streams up to 4K with async job progress and automatic clean-up.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Sangkara <span class="at">Web-IoT telemetry · LIDM</span></h3>
+            <span class="when">2026</span>
+          </div>
+          <p class="stack">Node.js, Express, MQTT (HiveMQ), MySQL, Next.js, ESP32 <a class="url" href="https://sangkara.irmajetson.my.id" target="_blank" rel="noopener">sangkara.irmajetson.my.id</a></p>
+          <ul>
+            <li>REST API and MQTT gateway (QoS 1) for two-way telemetry between ESP32 nodes and the web, with real-time analytics endpoints behind a Next.js dashboard.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>UNITY UNY <span class="at">Campus mobile app</span></h3>
+            <span class="when">2026</span>
+          </div>
+          <p class="stack">React Native (Expo), TypeScript, OpenAPI 3, Jest, ESLint</p>
+          <ul>
+            <li>Multi-role app with 11 screens for students, lecturers, staff and parents, built on a service layer typed against an OpenAPI 3 contract and checked in CI.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>INFINITE AI <span class="at">Campus knowledge RAG service</span></h3>
+            <span class="when">2026</span>
+          </div>
+          <p class="stack">FastAPI, PostgreSQL (asyncpg), Redis, FastEmbed, Docker, MCP</p>
+          <ul>
+            <li>Async hybrid vector and keyword retrieval with per-document visibility, Redis response cache, multi-provider LLM routing and an MCP server.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Cendekia <span class="at">arXiv research digest</span></h3>
+            <span class="when">2026</span>
+          </div>
+          <p class="stack">Python, APScheduler, SQLite WAL, Nginx, Telegram Bot <a class="url" href="https://srgate.kemahasiswaan.uny.ac.id/cendekia" target="_blank" rel="noopener">srgate.kemahasiswaan.uny.ac.id/cendekia</a></p>
+          <ul>
+            <li>Scheduled crawler, SQLite index, REST bridge and Telegram bot serving papers to a web reader, all inside 128 MB of memory.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Edge Hub <span class="at">Jetson Nano automation server</span></h3>
+            <span class="when">2026</span>
+          </div>
+          <p class="stack">Docker Compose, PostgreSQL 16, n8n, Cloudflare Tunnel, Linux</p>
+          <ul>
+            <li>n8n, PostgreSQL and a WhatsApp webhook gateway on ARM64, reachable through Cloudflare Tunnel without a static public IP.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2 class="label">Leadership</h2>
+      <div class="block-body">
+        <article class="entry">
+          <div class="entry-head">
+            <h3>President <span class="at">UKM RESTEK, INFINITE division, UNY</span></h3>
+            <span class="when">Dec 2025 – now</span>
+          </div>
+          <ul>
+            <li>Leads the Python/AI project lab and national competition mentoring (Gemastik, LIDM, Satria Data), and maintains INFINITE's Laravel 13 + Next.js 16 platform with k6 load-test plans.</li>
+          </ul>
+        </article>
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Google Student Ambassador <span class="at">Indonesia</span></h3>
+            <span class="when">Oct 2025 – Feb 2026</span>
+          </div>
+          <ul>
+            <li>Ran 16 campus campaigns on AI adoption and led Gemini Academy workshops.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2 class="label">Education</h2>
+      <div class="block-body">
+        <article class="entry">
+          <div class="entry-head">
+            <h3>B.Sc. Information Technology <span class="at">Universitas Negeri Yogyakarta</span></h3>
+            <span class="when">Jul 2024 – now</span>
+          </div>
+          <p class="stack">GPA 3.87 / 4.00. Web application engineering, database systems, network administration, cybersecurity, machine learning.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2 class="label">Skills</h2>
+      <div class="block-body">
+        <dl class="skills">
+          <dt>Backend &amp; APIs</dt>
+          <dd>Node.js, Express, Laravel, Django / DRF, FastAPI, REST, OpenAPI, OAuth2 / Sanctum, WebSockets, Socket.IO</dd>
+          <dt>Data &amp; messaging</dt>
+          <dd>PostgreSQL 16, Prisma, MySQL, MongoDB, Redis, BullMQ, Laravel Horizon, MQTT</dd>
+          <dt>Frontend &amp; mobile</dt>
+          <dd>React 19, Next.js, TanStack Start, TypeScript, Tailwind CSS, PWA, React Native (Expo)</dd>
+          <dt>Infra &amp; media</dt>
+          <dd>Docker &amp; Compose, Nginx, Caddy, Cloudflare Tunnel, Linux, FFmpeg (DASH/HLS), GitHub Actions</dd>
+        </dl>
+      </div>
+    </section>
   </main>
 
-  <script src="app.js?v=4.0"></script>
-</body>
+  <footer class="foot label">
+    <span>&copy; <span id="year">2026</span> Glenferdinza</span>
+    <a href="../">Back to the cat</a>
+  </footer>
 
+  <script src="app.js?v=11" defer></script>
+</body>
 </html>

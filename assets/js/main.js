@@ -1,159 +1,210 @@
-/**
- * Glenferdinza Gateway Hub // Interactive Logic
- * High-performance, lightweight particle canvas & theme controller.
- */
+/* Glenferdinza · landing
+   The cat is a mask: '#' cells are filled with characters of a line of code, 'O' are eyes,
+   'v' the nose. Only the tail cells change between frames, so the body text never jumps.
+   It redraws one small <pre> a few times a second and stops when it is off screen,
+   when the tab is hidden, or when the visitor prefers reduced motion. */
+(function () {
+  'use strict';
 
-document.addEventListener('DOMContentLoaded', () => {
-    // 1. Intelligent Theme Controller (Auto-detect + Persist)
-    const themeToggleBtn = document.getElementById('theme-toggle');
-    const htmlEl = document.documentElement;
+  var BODY = [
+    "       #                           #",
+    "       ###                       ###",
+    "      ######                   ######",
+    "      ########               ########",
+    "      ###############################",
+    "     #################################",
+    "     #################################",
+    "     #################################",
+    "    ######### OO ######### OO #########",
+    "     #################################",
+    "      ###############vv##############",
+    "        ###########################",
+    "             #################",
+    "           #####################",
+    "        ###########################",
+    "       #############################",
+    "      ###############################",
+    "     #################################",
+    "     #################################",
+    "     #################################",
+    "      ###############################",
+    "       #############################",
+    "         #########################",
+    "           ########     ########"
+  ];
 
-    const updateTheme = (theme) => {
-        htmlEl.setAttribute('data-theme', theme);
-        localStorage.setItem('theme', theme);
+  // Tail rows per frame (same size as BODY). Frame 0 is the resting pose.
+  var TAILS = [
+  [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "                                           ###",
+      "                                            ###",
+      "                                            ###",
+      "                                            ###",
+      "                                            ###",
+      "                                            ###",
+      "                                            ###",
+      "                                           ####",
+      "                                          ####",
+      "                                     ########",
+      "                                  #########",
+      "                                   ###",
+      ""
+    ],
+  [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "                                               ###",
+      "                                                ##",
+      "                                                ###",
+      "                                                ###",
+      "                                               ###",
+      "                                               ###",
+      "                                              ####",
+      "                                            #####",
+      "                                      #########",
+      "                                  ###########",
+      "                                   ####",
+      ""
+    ],
+  [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "                                        ##",
+      "                                        ###",
+      "                                         ###",
+      "                                         ###",
+      "                                          ###",
+      "                                          ###",
+      "                                          ###",
+      "                                          ###",
+      "                                         ###",
+      "                                        ####",
+      "                                    #######",
+      "                                  #######",
+      "                                   ##",
+      ""
+    ]
+  ];
+  var WAG = [0, 1, 0, 2];
+
+  var CODE = 'const cat=feed(portion);if(hungry){meow();}while(awake){purr();}return 0;';
+  var TAIL_CODE = '~purr()=>{wag;}';
+  var WIDTH = 52;
+
+  function esc(ch) {
+    return ch === '<' ? '&lt;' : ch === '>' ? '&gt;' : ch === '&' ? '&amp;' : ch;
+  }
+
+  function frame(tail, blink) {
+    var k = 0, j = 0, rows = [];
+    for (var r = 0; r < BODY.length; r++) {
+      var line = '', plain = '', tailRow = TAILS[tail][r] || '';
+      for (var c = 0; c < WIDTH; c++) {
+        var m = BODY[r].charAt(c) || ' ';
+        if (m === '#') {
+          plain += esc(CODE.charAt(k++ % CODE.length));
+        } else if (m === 'O') {
+          line += plain + '<span class="e">' + (blink ? '-' : 'O') + '</span>'; plain = '';
+        } else if (m === 'v') {
+          line += plain + '<span class="n">w</span>'; plain = '';
+        } else if (tailRow.charAt(c) === '#') {
+          line += plain + '<span class="t">' + esc(TAIL_CODE.charAt(j++ % TAIL_CODE.length)) + '</span>'; plain = '';
+        } else {
+          plain += ' ';
+        }
+      }
+      rows.push((line + plain).replace(/\s+$/, ''));
+    }
+    return rows.join('\n');
+  }
+
+  var cat = document.getElementById('cat');
+  if (cat) {
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var step = 0, blink = false, onScreen = true, wagTimer = null, blinkTimer = null;
+
+    var draw = function () { cat.innerHTML = frame(WAG[step % WAG.length], blink); };
+    draw();
+
+    var running = function () { return onScreen && !document.hidden; };
+
+    var scheduleBlink = function () {
+      clearTimeout(blinkTimer);
+      blinkTimer = setTimeout(function () {
+        if (running()) {
+          blink = true; draw();
+          setTimeout(function () {
+            blink = false; draw();
+            // Now and then a double blink
+            if (Math.random() < 0.25) {
+              setTimeout(function () { blink = true; draw(); setTimeout(function () { blink = false; draw(); }, 120); }, 180);
+            }
+          }, 130);
+        }
+        scheduleBlink();
+      }, 2600 + Math.random() * 3400);
     };
 
-    if (themeToggleBtn) {
-        themeToggleBtn.addEventListener('click', () => {
-            const currentTheme = htmlEl.getAttribute('data-theme') || 'dark';
-            const nextTheme = currentTheme === 'dark' ? 'light' : 'dark';
-            updateTheme(nextTheme);
-        });
-    }
+    var start = function () {
+      if (reduce || wagTimer) return;
+      wagTimer = setInterval(function () { if (running()) { step++; draw(); } }, 420);
+      scheduleBlink();
+    };
+    var stop = function () {
+      clearInterval(wagTimer); clearTimeout(blinkTimer); wagTimer = null;
+    };
 
-    // Cross-tab synchronization
-    window.addEventListener('storage', (e) => {
-        if (e.key === 'theme' && e.newValue) {
-            htmlEl.setAttribute('data-theme', e.newValue);
-        }
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        onScreen = entries[0].isIntersecting;
+        if (onScreen) start(); else stop();
+      }).observe(cat);
+    } else {
+      start();
+    }
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) stop(); else if (onScreen) start();
     });
+  }
 
-    // Auto-adapt to OS / Browser scheme changes if user hasn't explicitly set one
-    if (window.matchMedia) {
-        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {
-            if (!localStorage.getItem('theme')) {
-                updateTheme(e.matches ? 'dark' : 'light');
-            }
-        });
-    }
+  // Local time in Yogyakarta
+  var clock = document.getElementById('clock');
+  if (clock && window.Intl) {
+    var fmt = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'Asia/Jakarta' });
+    var tick = function () { clock.textContent = fmt.format(new Date()); };
+    tick();
+    setInterval(tick, 30000);
+  }
 
-    // 2. Dynamic Copyright Year
-    const yearEl = document.getElementById('year');
-    if (yearEl) {
-        yearEl.textContent = new Date().getFullYear();
-    }
-
-    // 3. Interactive Technical Particle Constellation Canvas
-    const canvas = document.getElementById('techCanvas');
-    if (canvas) {
-        const ctx = canvas.getContext('2d');
-        let width, height;
-        let particles = [];
-        const particleCount = 45;
-        const maxDistance = 120;
-        
-        let mouse = {
-            x: null,
-            y: null,
-            radius: 140
-        };
-
-        const resize = () => {
-            width = canvas.width = window.innerWidth;
-            height = canvas.height = window.innerHeight;
-            initParticles();
-        };
-
-        class Particle {
-            constructor() {
-                this.x = Math.random() * width;
-                this.y = Math.random() * height;
-                this.vx = (Math.random() - 0.5) * 0.45;
-                this.vy = (Math.random() - 0.5) * 0.45;
-                this.radius = Math.random() * 1.5 + 0.8;
-            }
-
-            update() {
-                this.x += this.vx;
-                this.y += this.vy;
-
-                if (this.x < 0 || this.x > width) this.vx *= -1;
-                if (this.y < 0 || this.y > height) this.vy *= -1;
-
-                // Mouse interactivity
-                if (mouse.x !== null && mouse.y !== null) {
-                    const dx = mouse.x - this.x;
-                    const dy = mouse.y - this.y;
-                    const dist = Math.sqrt(dx * dx + dy * dy);
-                    if (dist < mouse.radius) {
-                        const force = (mouse.radius - dist) / mouse.radius;
-                        this.x -= (dx / dist) * force * 1.2;
-                        this.y -= (dy / dist) * force * 1.2;
-                    }
-                }
-            }
-
-            draw(isDark) {
-                ctx.beginPath();
-                ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
-                ctx.fillStyle = isDark ? 'rgba(255, 42, 95, 0.45)' : 'rgba(225, 29, 72, 0.35)';
-                ctx.fill();
-            }
-        }
-
-        const initParticles = () => {
-            particles = [];
-            for (let i = 0; i < particleCount; i++) {
-                particles.push(new Particle());
-            }
-        };
-
-        const animate = () => {
-            ctx.clearRect(0, 0, width, height);
-            const isDark = htmlEl.getAttribute('data-theme') !== 'light';
-
-            // Connect nearby particles
-            for (let i = 0; i < particles.length; i++) {
-                for (let j = i + 1; j < particles.length; j++) {
-                    const dx = particles[i].x - particles[j].x;
-                    const dy = particles[i].y - particles[j].y;
-                    const dist = Math.sqrt(dx * dx + dy * dy);
-
-                    if (dist < maxDistance) {
-                        const alpha = (1 - dist / maxDistance) * (isDark ? 0.14 : 0.08);
-                        ctx.beginPath();
-                        ctx.moveTo(particles[i].x, particles[i].y);
-                        ctx.lineTo(particles[j].x, particles[j].y);
-                        ctx.strokeStyle = isDark 
-                            ? `rgba(255, 255, 255, ${alpha})` 
-                            : `rgba(0, 0, 0, ${alpha})`;
-                        ctx.lineWidth = 0.8;
-                        ctx.stroke();
-                    }
-                }
-            }
-
-            // Update and draw particles
-            particles.forEach(p => {
-                p.update();
-                p.draw(isDark);
-            });
-
-            requestAnimationFrame(animate);
-        };
-
-        window.addEventListener('resize', resize);
-        window.addEventListener('mousemove', (e) => {
-            mouse.x = e.clientX;
-            mouse.y = e.clientY;
-        });
-
-        window.addEventListener('mouseleave', () => {
-            mouse.x = null;
-            mouse.y = null;
-        });
-
-        resize();
-        animate();
-    }
-});
+  var year = document.getElementById('year');
+  if (year) year.textContent = String(new Date().getFullYear());
+})();

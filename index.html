@@ -1,171 +1,145 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-    <meta http-equiv="Pragma" content="no-cache">
-    <meta http-equiv="Expires" content="0">
-    <title>Glenferdinza — AI Engineer &amp; Systems Architect</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Glenferdinza / Backend &amp; full-stack engineer</title>
+  <meta name="description" content="Glenferdinza builds the backend and the screens on top of it: APIs, IoT telemetry and web apps that stay up. Based in Yogyakarta.">
+  <meta name="author" content="Glenferdinza">
+  <meta name="theme-color" content="#0C0A09">
+  <meta name="color-scheme" content="dark">
 
-    <!-- Theme & Cache Management -->
-    <script>
-        (function() {
-            let currentTheme = localStorage.getItem('theme');
-            if (!currentTheme) {
-                currentTheme = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
-            }
-            document.documentElement.setAttribute('data-theme', currentTheme);
-            if ('serviceWorker' in navigator) {
-                navigator.serviceWorker.getRegistrations().then(function(registrations) {
-                    for(let r of registrations) r.unregister();
-                });
-            }
-            if ('caches' in window) {
-                caches.keys().then(function(names) {
-                    for (let n of names) caches.delete(n);
-                });
-            }
-        })();
-    </script>
+  <meta property="og:title" content="Glenferdinza">
+  <meta property="og:description" content="Backend &amp; full-stack engineer in Yogyakarta. A few things I built, and where to find the rest.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="./assets/images/profile.jpg">
 
-    <!-- Typography: IBM Plex Sans & IBM Plex Mono -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-    
-    <!-- Font Awesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=11">
+  <link rel="apple-touch-icon" href="favicon.svg?v=11">
 
-    <!-- Custom Stylesheet -->
-    <link rel="stylesheet" href="./assets/css/styles.css?v=10.0">
-    
-    <!-- SEO Meta Tags -->
-    <meta name="description" content="Glenferdinza — AI Engineer &amp; Systems Architect. Portfolio, writing, and contact.">
-    <meta name="author" content="Glenferdinza">
-    
-    <!-- Open Graph -->
-    <meta property="og:title" content="Glenferdinza — AI Engineer">
-    <meta property="og:description" content="AI Engineer &amp; problem solver building production-grade AI systems, robust backend automation, and resilient IoT edge architectures.">
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="./assets/images/profile.jpg">
-    
-    <!-- Favicon (Synchronized with Portfolio Brand) -->
-    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=9">
-    <link rel="shortcut icon" href="favicon.svg?v=9">
-    <link rel="apple-touch-icon" href="favicon.svg?v=9">
+  <!-- Unregister the old self-purging service worker left by earlier versions -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.getRegistrations().then(function (rs) { rs.forEach(function (r) { r.unregister(); }); });
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Serif:ital,wght@0,300;1,300&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./assets/css/styles.css?v=11">
 </head>
 <body>
-    <!-- Subtle Background Ambient Glow -->
-    <div class="ambient-glow glow-top"></div>
-    <div class="ambient-glow glow-bottom"></div>
+  <a class="skip" href="#work">Skip to work</a>
 
-    <!-- Top Navigation Bar -->
-    <header class="top-nav">
-        <div class="nav-container">
-            <span class="nav-brand">Glenferdinza</span>
-            
-            <div class="nav-controls">
-                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme" title="Toggle Theme">
-                    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="5"></circle>
-                        <line x1="12" y1="1" x2="12" y2="3"></line>
-                        <line x1="12" y1="21" x2="12" y2="23"></line>
-                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-                        <line x1="1" y1="12" x2="3" y2="12"></line>
-                        <line x1="21" y1="12" x2="23" y2="12"></line>
-                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                    </svg>
-                    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                    </svg>
-                </button>
-            </div>
+  <header class="bar">
+    <a class="bar-name" href="./">Glenferdinza</a>
+    <nav class="bar-links" aria-label="Main">
+      <a class="pill" href="#work">Work</a>
+      <a class="pill" href="./cv/">CV</a>
+      <a class="pill pill-solid" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero: name + short line on the left, the code cat on the right -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="label">Backend &amp; full-stack engineer <span class="sep">/</span> Yogyakarta, <span id="clock">--:--</span> WIB</p>
+        <h1 class="display">I build the part you don't see, and <em>keep it running.</em></h1>
+        <p class="lead">
+          APIs, queues and IoT telemetry, with the screens that sit on top of them.
+          Right now I'm an intern on PurrStation, a street-cat feeder people watch live and feed from the web.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#work">See the work</a>
+          <a class="btn" href="./cv/">Read the CV</a>
         </div>
-    </header>
+      </div>
 
-    <!-- Main Content -->
-    <main class="main-wrapper">
-        <div class="hub-card">
-            <!-- Profile Section -->
-            <section class="profile-header">
-                <div class="avatar-box">
-                    <img src="./assets/images/profile.jpg" alt="Glenferdinza" class="avatar-img" />
-                </div>
+      <figure class="cat-frame" aria-label="A cat drawn out of code characters">
+        <pre class="cat" id="cat" aria-hidden="true"></pre>
+        <figcaption class="label cat-cap">
+          <span>cat.js</span>
+          <span class="cat-hint">blinks, wags, eats semicolons</span>
+        </figcaption>
+      </figure>
+    </section>
 
-                <div class="profile-text">
-                    <h1 class="profile-name">Glenferdinza<span class="accent-dot">.</span></h1>
-                    <p class="profile-role">AI Engineer &amp; Systems Architect</p>
-                    <p class="profile-bio">
-                        Building production-grade AI systems, robust backend automation, and high-performance IoT edge architectures.
-                    </p>
-                </div>
-            </section>
+    <!-- A small showcase: three projects, the rest lives on glen-dev -->
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="section-head">
+        <h2 class="label" id="work-title">Selected work <span class="sep">/</span> 03</h2>
+        <a class="label link-quiet" href="https://glen-dev.vercel.app" target="_blank" rel="noopener">All projects &#8599;</a>
+      </div>
 
-            <!-- Curated Links -->
-            <section class="gateway-section">
-                <div class="action-links">
-                    <!-- 1. Portfolio -->
-                    <a href="https://glen-dev.vercel.app" target="_blank" rel="noopener noreferrer" class="action-card featured-card">
-                        <div class="card-inner">
-                            <span class="card-title">Portfolio</span>
-                            <span class="card-sub">Interactive AI &amp; Systems Architecture</span>
-                        </div>
-                        <span class="card-arrow">&rarr;</span>
-                    </a>
+      <ol class="projects">
+        <li>
+          <a class="project" href="https://purrduli.tech" target="_blank" rel="noopener">
+            <span class="p-num label">01</span>
+            <span class="p-main">
+              <span class="p-title">PurrStation</span>
+              <span class="p-desc">A smart feeder for street cats. Watch the camera live, buy a coin, drop a meal. I work across the web app, the API and the admin dashboard.</span>
+            </span>
+            <span class="p-meta label">
+              <span>Full-stack intern</span>
+              <span class="p-stack">React 19 / Express / Prisma / MQTT / ESP32-P4</span>
+            </span>
+            <span class="p-go" aria-hidden="true">&#8599;</span>
+          </a>
+        </li>
+        <li>
+          <a class="project" href="https://srgate.kemahasiswaan.uny.ac.id" target="_blank" rel="noopener">
+            <span class="p-num label">02</span>
+            <span class="p-main">
+              <span class="p-title">SRGate PKM portal</span>
+              <span class="p-desc">A redesign of UNY's student research portal for seven roles, from students to reviewers. Same features, calmer screens, and light enough for entry-level phones.</span>
+            </span>
+            <span class="p-meta label">
+              <span>UI redesign</span>
+              <span class="p-stack">React 19 / Vite / Tailwind v4</span>
+            </span>
+            <span class="p-go" aria-hidden="true">&#8599;</span>
+          </a>
+        </li>
+        <li>
+          <div class="project">
+            <span class="p-num label">03</span>
+            <span class="p-main">
+              <span class="p-title">UNITY UNY</span>
+              <span class="p-desc">One campus app for students, lecturers, staff and parents. Eleven screens that change with the role, built against a strict OpenAPI contract.</span>
+            </span>
+            <span class="p-meta label">
+              <span>Mobile developer</span>
+              <span class="p-stack">React Native / TypeScript / OpenAPI 3</span>
+            </span>
+            <span class="p-go p-go-off" aria-hidden="true">&#8212;</span>
+          </div>
+        </li>
+      </ol>
+    </section>
 
-                    <!-- 2. Writing -->
-                    <a href="https://glen-dev.vercel.app/writing" target="_blank" rel="noopener noreferrer" class="action-card">
-                        <div class="card-inner">
-                            <span class="card-title">Writing</span>
-                            <span class="card-sub">Research &amp; Engineering Articles</span>
-                        </div>
-                        <span class="card-arrow">&rarr;</span>
-                    </a>
+    <!-- Contact -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <p class="label">Contact</p>
+      <h2 class="display display-sm" id="contact-title">Got something that needs to <em>stay up?</em></h2>
+      <a class="mail" href="mailto:glenferdinza21@gmail.com">glenferdinza21@gmail.com</a>
+      <ul class="elsewhere">
+        <li><a href="https://wa.me/6281225495018" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="https://github.com/Glenferdinza" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/glenferdinza-efian" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://glen-dev.vercel.app/writing" target="_blank" rel="noopener">Writing</a></li>
+        <li><a href="https://instagram.com/g.syaaaa" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </section>
+  </main>
 
-                    <!-- 3. WhatsApp Contact -->
-                    <a href="https://wa.me/6281225495018" target="_blank" rel="noopener noreferrer" class="action-card">
-                        <div class="card-inner">
-                            <span class="card-title">WhatsApp Contact</span>
-                            <span class="card-sub">Direct Project Inquiries &amp; Chat</span>
-                        </div>
-                        <span class="card-arrow">&rarr;</span>
-                    </a>
-                </div>
-            </section>
+  <footer class="foot label">
+    <span>&copy; <span id="year">2026</span> Glenferdinza</span>
+    <span>Set in IBM Plex. No cats were harmed.</span>
+  </footer>
 
-            <!-- Social Networks -->
-            <section class="social-section">
-                <div class="social-grid">
-                    <a href="https://github.com/Glenferdinza" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub">
-                        <i class="fab fa-github"></i>
-                        <span class="social-tooltip">GitHub</span>
-                    </a>
-                    <a href="https://www.linkedin.com/in/glenferdinza-efian" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn">
-                        <i class="fab fa-linkedin-in"></i>
-                        <span class="social-tooltip">LinkedIn</span>
-                    </a>
-                    <a href="mailto:glenferdinza21@gmail.com" class="social-pill" aria-label="Email">
-                        <i class="fas fa-envelope"></i>
-                        <span class="social-tooltip">Email</span>
-                    </a>
-                    <a href="https://instagram.com/g.syaaaa" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Instagram">
-                        <i class="fab fa-instagram"></i>
-                        <span class="social-tooltip">Instagram</span>
-                    </a>
-                </div>
-            </section>
-
-            <!-- Footer -->
-            <footer class="hub-footer">
-                <p>© <span id="year">2026</span> Glenferdinza</p>
-            </footer>
-        </div>
-    </main>
-
-    <!-- Main Logic -->
-    <script src="./assets/js/main.js?v=9.0"></script>
+  <script src="./assets/js/main.js?v=11" defer></script>
 </body>
 </html>
