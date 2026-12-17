@@ -1,17 +1,15 @@
 /* ==========================================================================
    Glenferdinza · CV
-   Same three tones as the landing: ink, bone, vermilion.
-   On paper (Save as PDF) it flips to white paper, dark ink and a deeper red.
+   Same two tones as the landing: soft black and white.
+   On paper (Save as PDF) it flips to white paper and black ink.
    ========================================================================== */
 
 :root {
-  --ink: #0C0A09;
-  --ink-2: #151210;
-  --bone: #EDE6DA;
-  --bone-muted: rgba(237, 230, 218, 0.62);
-  --bone-faint: rgba(237, 230, 218, 0.38);
-  --line: rgba(237, 230, 218, 0.12);
-  --red: #FF3B2F;
+  --ink: #161616;
+  --bone: #F2F2F2;
+  --bone-muted: rgba(242, 242, 242, 0.62);
+  --bone-faint: rgba(242, 242, 242, 0.38);
+  --line: rgba(242, 242, 242, 0.12);
 
   --serif: "IBM Plex Serif", Georgia, serif;
   --sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -38,8 +36,8 @@ body {
 a { color: inherit; text-decoration: none; }
 ul, dl { list-style: none; }
 button { font: inherit; color: inherit; background: none; cursor: pointer; }
-::selection { background: var(--red); color: var(--ink); }
-:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; border-radius: 2px; }
+::selection { background: var(--bone); color: var(--ink); }
+:focus-visible { outline: 2px solid var(--bone); outline-offset: 3px; border-radius: 2px; }
 
 .label { font-family: var(--mono); font-size: 0.75rem; line-height: 1.5; color: var(--bone-muted); font-weight: 400; }
 .sep { color: var(--bone-faint); padding: 0 0.35em; }
@@ -61,9 +59,9 @@ button { font: inherit; color: inherit; background: none; cursor: pointer; }
 .pill:active { transform: scale(0.97); }
 .pill-solid { background: var(--bone); color: var(--ink); border-color: var(--bone); }
 @media (hover: hover) {
-  .bar-name:hover { color: var(--red); }
+  .bar-name:hover { color: var(--bone-muted); }
   .pill:hover { border-color: var(--bone-faint); }
-  .pill-solid:hover { background: var(--red); border-color: var(--red); }
+  .pill-solid:hover { background: transparent; color: var(--bone); }
 }
 
 /* Document */
@@ -76,10 +74,10 @@ button { font: inherit; color: inherit; background: none; cursor: pointer; }
   font-size: clamp(2.1rem, 5vw, 3.75rem); line-height: 1.04; letter-spacing: -0.025em;
   text-wrap: balance; max-width: 18ch;
 }
-.cv-role { margin-top: 0.75rem; font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 1.375rem; color: var(--red); }
+.cv-role { margin-top: 0.75rem; font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 1.375rem; color: var(--bone-muted); }
 .cv-contact { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; margin-top: 1.5rem; color: var(--bone-muted); font-size: 0.9375rem; }
 .cv-contact a { text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 4px; transition: color 200ms var(--ease), text-decoration-color 200ms var(--ease); }
-@media (hover: hover) { .cv-contact a:hover { color: var(--bone); text-decoration-color: var(--red); } }
+@media (hover: hover) { .cv-contact a:hover { color: var(--bone); text-decoration-color: var(--bone); } }
 
 .block {
   display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: 1.5rem;
@@ -94,10 +92,10 @@ button { font: inherit; color: inherit; background: none; cursor: pointer; }
 .entry .at { display: block; font-weight: 400; color: var(--bone-muted); font-size: 0.9375rem; }
 .when { flex-shrink: 0; font-family: var(--mono); font-size: 0.75rem; color: var(--bone-faint); }
 .stack { margin-top: 0.35rem; font-family: var(--mono); font-size: 0.75rem; color: var(--bone-faint); }
-.url { display: inline-block; margin-left: 0.6rem; color: var(--bone-muted); text-decoration: underline; text-decoration-color: var(--red); text-underline-offset: 3px; }
+.url { display: inline-block; margin-left: 0.6rem; color: var(--bone-muted); text-decoration: underline; text-decoration-color: var(--bone-faint); text-underline-offset: 3px; }
 .entry ul { margin-top: 0.6rem; display: grid; gap: 0.4rem; }
 .entry li { position: relative; padding-left: 1.1rem; color: var(--bone-muted); }
-.entry li::before { content: "/"; position: absolute; left: 0; color: var(--red); font-family: var(--mono); font-size: 0.8125rem; line-height: 1.85; }
+.entry li::before { content: "/"; position: absolute; left: 0; color: var(--bone-faint); font-family: var(--mono); font-size: 0.8125rem; line-height: 1.85; }
 
 .skills { display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: 0.6rem 1.25rem; }
 .skills dt { font-weight: 500; }
@@ -110,7 +108,7 @@ button { font: inherit; color: inherit; background: none; cursor: pointer; }
   border-top: 1px solid var(--line); color: var(--bone-faint);
 }
 .foot a { transition: color 200ms var(--ease); }
-@media (hover: hover) { .foot a:hover { color: var(--red); } }
+@media (hover: hover) { .foot a:hover { color: var(--bone); } }
 
 @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
 .cv-head { animation: rise 600ms var(--ease) both; }
@@ -134,8 +132,8 @@ button { font: inherit; color: inherit; background: none; cursor: pointer; }
 
 @media print {
   :root {
-    --ink: #FFFFFF; --bone: #16110F;
-    --bone-muted: #3B3532; --bone-faint: #6E6662; --line: #DDD6CE; --red: #C8231A;
+    --ink: #FFFFFF; --bone: #161616;
+    --bone-muted: #3A3A3A; --bone-faint: #6B6B6B; --line: #DADADA;
     color-scheme: light;
   }
   body { font-size: 8.9pt; line-height: 1.4; }
