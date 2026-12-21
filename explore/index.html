@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Explore / Glenferdinza</title>
+  <meta name="description" content="Apps by Glenferdinza that you can open in the browser or install on Windows and Android.">
+  <meta name="theme-color" content="#161616">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="Explore / Glenferdinza">
+  <meta property="og:description" content="Apps you can open in the browser or install on Windows and Android.">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg?v=11">
+  <link rel="apple-touch-icon" href="../favicon.svg?v=11">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Serif:ital,wght@0,300;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=12">
+</head>
+<body id="top">
+  <a class="skip" href="#apps">Skip to apps</a>
+
+  <header class="bar">
+    <a class="bar-name" href="../">Glenferdinza</a>
+    <nav class="bar-links" aria-label="Main">
+      <a class="pill pill-work" href="../#work">Work</a>
+      <a class="pill" href="./" aria-current="page">Explore</a>
+      <a class="pill" href="../cv/">CV</a>
+      <a class="pill pill-solid" href="../#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="explore-head">
+      <h1 class="display">Apps you can <em>open right now.</em></h1>
+      <p class="lead">Run them in the browser, or install them on Windows and Android.</p>
+    </section>
+
+    <!-- One <article class="app"> per app. Download goes to the app's own site, so nothing here changes on a release. -->
+    <div class="apps" id="apps">
+      <article class="app" id="lora" aria-labelledby="lora-title">
+        <div class="app-shots">
+          <img src="images/lora-desktop.webp" width="1280" height="800" alt="LoRa Campus Simulator on a desktop: summary table and charts for SF7 and SF10">
+          <img src="images/lora-phone.webp" width="360" height="720" alt="The same results in the phone version">
+        </div>
+        <div class="app-body">
+          <div>
+            <h2 class="p-title" id="lora-title">LoRa Campus Simulator</h2>
+            <p class="p-desc">Place 1 to 8 nodes around a gateway, pick a spreading factor, and see how many packets arrive, why the rest are lost, and how much energy each one costs. It uses the LoRaSim formulas, plus a mode built from a drive test at the UNY campus.</p>
+            <p class="app-links"><a href="https://lorasimcampus.vercel.app/en/" target="_blank" rel="noopener">Website</a><a href="https://github.com/Glenferdinza/LoraSimCampus" target="_blank" rel="noopener">Source code</a></p>
+          </div>
+          <div class="app-get">
+            <a class="btn btn-accent" href="https://lorasimcampus.vercel.app/simulator/?lang=en" target="_blank" rel="noopener">Open in browser</a>
+            <a class="btn" href="https://lorasimcampus.vercel.app/en/#unduh" target="_blank" rel="noopener">Download</a>
+            <p class="label">Windows and Android, in English and Indonesian</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="foot label">
+    <span>&copy; <span id="year">2026</span> Glenferdinza</span>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <script src="../assets/js/main.js?v=11" defer></script>
+</body>
+</html>
