@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <!-- Line drawings for the landing and Explore pages. One tone: currentColor, at lower opacity for fills. All stand on y = 139 -->
+  <symbol id="feeder" viewBox="0 0 120 140"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M34 52h52l-5-20H39z" fill="currentColor" fill-opacity=".14"/><path d="M34 32h52"/><rect x="30" y="52" width="60" height="87" rx="5"/>
+    <circle cx="60" cy="72" r="10"/><circle cx="60" cy="72" r="3.500" fill="currentColor"/><path d="M46 96h28v14H46z" fill="currentColor" fill-opacity=".14"/>
+    <path d="M40 124h40l-5 15H45z" fill="currentColor"/><path d="M53 118v.1M60 116v.1M67 118v.1" stroke-width="4"/><path d="M60 32V20"/><circle cx="60" cy="17" r="3" fill="currentColor"/><path d="M50 12a12 12 0 0 1 20 0"/></g></symbol>
+  <symbol id="tower" viewBox="0 0 120 140"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M57 34 34 139M63 34l23 105M51 62h18M45 90h30M39 117h42M51 62l24 28M69 62 45 90M45 90l36 27M75 90l-36 27"/><circle cx="60" cy="27" r="6" fill="currentColor"/>
+    <path d="M46 40a19 19 0 0 1 0-26M74 40a19 19 0 0 0 0-26M37 48a31 31 0 0 1 0-42M83 48a31 31 0 0 0 0-42"/></g></symbol>
+  <symbol id="server" viewBox="0 0 120 140"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="22" y="18" width="76" height="121" rx="6"/><rect x="30" y="27" width="60" height="21" rx="3" fill="currentColor" fill-opacity=".14"/><rect x="30" y="54" width="60" height="21" rx="3"/><rect x="30" y="81" width="60" height="21" rx="3" fill="currentColor" fill-opacity=".14"/><rect x="30" y="108" width="60" height="21" rx="3"/>
+    <path d="M56 37.500h26M56 64.500h26M56 91.500h26M56 118.500h26"/><path d="M39 37.500v.1M47 37.500v.1M39 64.500v.1M39 91.500v.1M47 91.500v.1M39 118.500v.1" stroke-width="5"/></g></symbol>
+  <symbol id="database" viewBox="0 0 120 140"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 60v67c0 7 16 12 36 12s36-5 36-12V60"/><ellipse cx="60" cy="60" rx="36" ry="12" fill="currentColor" fill-opacity=".14"/><path d="M24 82c0 7 16 12 36 12s36-5 36-12M24 105c0 7 16 12 36 12s36-5 36-12"/><path d="M36 85v.1M36 108v.1M36 128v.1" stroke-width="5"/></g></symbol>
+  <symbol id="laptop" viewBox="0 0 150 140"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="20" y="46" width="110" height="80" rx="6"/><path d="M20 60h110M28 53.500v.1M35 53.500v.1M42 53.500v.1"/><path d="M6 128h138l-7 11H13z" fill="currentColor"/>
+    <path d="M32 74h26M32 84h18M32 94h22"/><path d="M70 114V98h9v16zM86 114V84h9v30zM102 114V73h9v41z" fill="currentColor" fill-opacity=".3"/><path d="M66 114h50"/></g></symbol>
+  <symbol id="phone" viewBox="0 0 90 140"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="18" y="38" width="54" height="101" rx="9"/><path d="M39 46h12"/><rect x="26" y="56" width="16" height="16" rx="4" fill="currentColor"/><rect x="48" y="56" width="16" height="16" rx="4" fill="currentColor" fill-opacity=".14"/><path d="M27 82h36M27 91h24"/>
+    <rect x="26" y="112" width="38" height="15" rx="7.500" fill="currentColor" fill-opacity=".14"/><path d="M45 100v18M39.500 113l5.500 5.500 5.500-5.500"/></g></symbol>
+  <symbol id="plant" viewBox="0 0 90 140"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M26 108h38l-5 31H31z" fill="currentColor"/><path d="M45 108V66"/><path d="M45 92C30 92 20 82 19 66c15 0 26 10 26 26z" fill="currentColor" fill-opacity=".14"/><path d="M45 84c15 0 25-11 26-28-15 0-26 11-26 28z" fill="currentColor" fill-opacity=".14"/><path d="M45 66c-9-8-9-22 0-32 9 10 9 24 0 32z"/></g></symbol>
+  <symbol id="mug" viewBox="0 0 80 140"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 98h38v32a9 9 0 0 1-9 9H25a9 9 0 0 1-9-9z" fill="currentColor" fill-opacity=".14"/><path d="M54 106h6a8 8 0 0 1 0 18h-6M28 88c-4-5 4-8 0-14M42 88c-4-5 4-8 0-14"/></g></symbol>
+  <symbol id="plane" viewBox="0 0 240 150"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M232 14 150 48l28 14z" fill="currentColor" fill-opacity=".14"/><path d="M232 14 178 62l6 32z"/><path d="M178 62l4 32 12-17" /><path d="M150 72c-26 26-60 40-78 26s2-40 20-28-2 60-86 62" stroke-dasharray="2 8"/></g></symbol>
+</svg>
