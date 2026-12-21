@@ -111,7 +111,7 @@ ol, ul { list-style: none; }
    -------------------------------------------------------------------------- */
 .hero {
   max-width: var(--max); margin: 0 auto;
-  padding: clamp(3rem, 9vw, 7.5rem) var(--pad) clamp(3.5rem, 8vw, 6.5rem);
+  padding: clamp(1.5rem, 4.5vw, 3.5rem) var(--pad) clamp(3.5rem, 8vw, 6.5rem);
   display: grid;
   grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
   gap: clamp(2rem, 5vw, 4.5rem);
@@ -148,7 +148,7 @@ ol, ul { list-style: none; }
 /* The cable: a drop below each item, joined by one dashed run */
 .scene-wired span::after { content: ""; position: absolute; left: 50%; top: 100%; height: var(--deep); border-left: 1px dashed var(--bone-faint); }
 .scene-wired::after { content: ""; position: absolute; top: calc(100% + var(--deep)); left: calc(var(--tall) * 60 / 140); right: calc(var(--tall) * 45 / 140); border-top: 1px dashed var(--bone-faint); }
-.scene-desk { --tall: clamp(92px, 27vw, 150px); justify-content: center; gap: clamp(0px, 1.5vw, 20px); width: min(100% - 2 * var(--pad), 34rem); margin-bottom: clamp(1.5rem, 3vw, 2.25rem); }
+.scene-desk { --tall: clamp(92px, 27vw, 150px); justify-content: center; gap: clamp(0px, 1.5vw, 20px); width: min(100% - 2 * var(--pad), 34rem); margin-bottom: clamp(3.25rem, 7vw, 5.5rem); }
 .plane { position: absolute; right: var(--pad); bottom: clamp(4rem, 9vw, 7rem); width: clamp(110px, 17vw, 200px); height: auto; color: var(--bone-muted); }
 
 /* --------------------------------------------------------------------------
@@ -225,22 +225,18 @@ ol, ul { list-style: none; }
    Explore: apps to open or install
    -------------------------------------------------------------------------- */
 .explore-head, .apps, .app { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad); }
-.explore-head { padding-top: clamp(2rem, 5vw, 4rem); padding-bottom: clamp(1.5rem, 3vw, 2.25rem); }
+.explore-head { padding-top: clamp(1.5rem, 4.5vw, 3.5rem); padding-bottom: clamp(1.5rem, 3vw, 2.25rem); }
 .explore-head { text-align: center; }
-.apps { --gap: clamp(14px, 3vw, 32px); max-width: calc(36rem + 2 * var(--gap) + 2 * var(--pad)); display: flex; flex-wrap: wrap; justify-content: center; gap: 2.25rem var(--gap); }
-.apps li { width: min(12rem, (100% - 2 * var(--gap)) / 3 - 0.1px); }
-.apps, .app { padding-bottom: clamp(4rem, 9vw, 7rem); }
-/* Logo, a line, then the name */
-.app-tile {
-  display: block; padding-top: 0.75rem; border-radius: 4px;
-  font-weight: 500; line-height: 1.35; text-align: center; text-wrap: balance;
-  transition: transform 160ms var(--ease);
-}
-.app-tile img { display: block; width: 96px; height: auto; margin: 0 auto 1.125rem; }
-.app-tile span { display: block; padding-top: 0.875rem; border-top: 1px solid var(--bone-faint); transition: border-color 200ms var(--ease); }
+/* The apps sit below the desk, in its width, three across */
+.apps { display: flex; flex-wrap: wrap; justify-content: center; row-gap: 2.5rem; width: min(100% - 2 * var(--pad), 34rem); padding-inline: 0; }
+.apps li { width: 33.33%; }
+.app-tile { display: block; color: var(--bone-muted); font-weight: 500; line-height: 1.35; text-align: center; transition: color 200ms var(--ease), transform 160ms var(--ease); }
+.app-tile svg { display: block; width: 88px; height: 88px; margin: 0 auto; }
+.app-tile span { display: block; padding: 0.875rem 4px 0; color: var(--bone); text-wrap: balance; }
+.apps, .app { padding-bottom: clamp(3.5rem, 7vw, 5.5rem); }
 .app-tile:active { transform: scale(0.97); }
 .app-back { display: inline-block; padding: 0.75rem 0; margin: clamp(0.5rem, 2vw, 1.5rem) 0 0.5rem; }
-@media (hover: hover) { .app-tile:hover span { border-color: var(--bone); } }
+@media (hover: hover) { .app-tile:hover { color: var(--bone); } }
 /* Column ratio = the two image ratios, so both end up the same height */
 .app-shots { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 0.5fr); gap: clamp(8px, 1.4vw, 16px); }
 .app-shots img { display: block; width: 100%; height: auto; border-radius: 8px; }
@@ -302,6 +298,5 @@ ol, ul { list-style: none; }
   .scene .wide { display: none; }
   .plane { top: 2rem; bottom: auto; }
   .app-tile { font-size: 0.8125rem; }
-  .app-tile img { width: 64px; margin-bottom: 0.875rem; }
-  .app-tile span { padding-top: 0.625rem; }
+  .app-tile svg { width: 64px; height: 64px; }
 }

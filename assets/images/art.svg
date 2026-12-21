@@ -24,4 +24,7 @@
     <path d="M16 98h38v32a9 9 0 0 1-9 9H25a9 9 0 0 1-9-9z" fill="currentColor" fill-opacity=".14"/><path d="M54 106h6a8 8 0 0 1 0 18h-6M28 88c-4-5 4-8 0-14M42 88c-4-5 4-8 0-14"/></g></symbol>
   <symbol id="plane" viewBox="0 0 240 150"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M232 14 150 48l28 14z" fill="currentColor" fill-opacity=".14"/><path d="M232 14 178 62l6 32z"/><path d="M178 62l4 32 12-17" /><path d="M150 72c-26 26-60 40-78 26s2-40 20-28-2 60-86 62" stroke-dasharray="2 8"/></g></symbol>
+  <!-- App logos, redrawn in the same line. Name them app-<name> -->
+  <symbol id="app-lora" viewBox="0 0 96 96"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="94" height="94" rx="19" stroke-width="2" fill="currentColor" fill-opacity=".14"/><path transform="scale(.375)" stroke-width="14" d="M42 128C64.32 58 81.68 58 104 128C120.56 198 133.44 198 150 128C162.96 58 173.04 58 186 128C196.08 198 203.92 198 214 128"/></g></symbol>
 </svg>
