@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Serif:ital,wght@0,300;1,300&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/styles.css?v=12">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=13">
 </head>
 <body id="top">
   <a class="skip" href="#apps">Skip to apps</a>
@@ -34,31 +34,18 @@
 
   <main>
     <section class="explore-head">
-      <h1 class="display">Apps you can <em>open right now.</em></h1>
-      <p class="lead">Run them in the browser, or install them on Windows and Android.</p>
+      <h1 class="display display-sm">Apps you can <em>open right now.</em></h1>
     </section>
 
-    <!-- One <article class="app"> per app. Download goes to the app's own site, so nothing here changes on a release. -->
-    <div class="apps" id="apps">
-      <article class="app" id="lora" aria-labelledby="lora-title">
-        <div class="app-shots">
-          <img src="images/lora-desktop.webp" width="1280" height="800" alt="LoRa Campus Simulator on a desktop: summary table and charts for SF7 and SF10">
-          <img src="images/lora-phone.webp" width="360" height="720" alt="The same results in the phone version">
-        </div>
-        <div class="app-body">
-          <div>
-            <h2 class="p-title" id="lora-title">LoRa Campus Simulator</h2>
-            <p class="p-desc">Place 1 to 8 nodes around a gateway, pick a spreading factor, and see how many packets arrive, why the rest are lost, and how much energy each one costs. It uses the LoRaSim formulas, plus a mode built from a drive test at the UNY campus.</p>
-            <p class="app-links"><a href="https://lorasimcampus.vercel.app/en/" target="_blank" rel="noopener">Website</a><a href="https://github.com/Glenferdinza/LoraSimCampus" target="_blank" rel="noopener">Source code</a></p>
-          </div>
-          <div class="app-get">
-            <a class="btn btn-accent" href="https://lorasimcampus.vercel.app/simulator/?lang=en" target="_blank" rel="noopener">Open in browser</a>
-            <a class="btn" href="https://lorasimcampus.vercel.app/en/#unduh" target="_blank" rel="noopener">Download</a>
-            <p class="label">Windows and Android, in English and Indonesian</p>
-          </div>
-        </div>
-      </article>
-    </div>
+    <!-- One tile per app, three across. Each tile opens the app's own page in explore/<name>/ -->
+    <ul class="apps" id="apps">
+      <li>
+        <a class="app-tile" href="./lora/">
+          <img src="lora/icon.svg" width="88" height="88" alt="">
+          <span>LoRa Campus Simulator</span>
+        </a>
+      </li>
+    </ul>
   </main>
 
   <footer class="foot label">
