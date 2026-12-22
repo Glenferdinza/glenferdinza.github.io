@@ -21,8 +21,8 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Serif:ital,wght@0,300;1,300&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=19">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20">
 </head>
 <body>
   <header class="bar">
@@ -42,7 +42,6 @@
     </div>
     <div class="sheet">
     <header class="cv-head">
-      <p class="label">Curriculum vitae <span class="sep">/</span> updated Dec 2026</p>
       <h1 class="cv-name">Glenferdinza Aghis Asyadda Rayndika Efian</h1>
       <p class="cv-role">Backend &amp; full-stack engineer</p>
       <ul class="cv-contact">
@@ -55,7 +54,7 @@
     </header>
 
     <section class="block">
-      <h2 class="label">Summary</h2>
+      <h2>Summary</h2>
       <div class="block-body">
         <p class="summary">
           Information Technology student at Universitas Negeri Yogyakarta (GPA 3.87) working on backend and full-stack systems.
@@ -67,14 +66,14 @@
     </section>
 
     <section class="block">
-      <h2 class="label">Experience</h2>
+      <h2>Work Experience</h2>
       <div class="block-body">
         <article class="entry">
           <div class="entry-head">
             <h3>Full-Stack Developer Intern <span class="at">Berikan Protein Initiative · PurrStation</span></h3>
-            <span class="when">Nov 2026 – now</span>
+            <span class="when">Nov 2026 – Present</span>
           </div>
-          <p class="stack">React 19, TanStack Start, Express, Prisma, PostgreSQL, BullMQ, Redis, MQTT, Socket.IO, ESP32-P4, Docker</p>
+          <p class="stack">Technologies: React 19, TanStack Start, Express, Prisma, PostgreSQL, BullMQ, Redis, MQTT, Socket.IO, ESP32-P4, Docker</p>
           <ul>
             <li>Ship features across the donor web app, the Express + Prisma API and the admin dashboard of a smart street-cat feeder with a live camera.</li>
             <li>Built cat detection end to end: IR motion events over MQTT start the stream on demand, a YOLO11n ONNX service logs sightings, and favourites get push notifications with per-user daily caps.</li>
@@ -85,9 +84,9 @@
         <article class="entry">
           <div class="entry-head">
             <h3>Backend Developer Intern <span class="at">PT Madana · Titian ERP</span></h3>
-            <span class="when">Aug – Oct 2026</span>
+            <span class="when">Aug 2026 – Oct 2026</span>
           </div>
-          <p class="stack">Laravel 12, MySQL, Sanctum, Spatie RBAC, PHPUnit</p>
+          <p class="stack">Technologies: Laravel 12, MySQL, Sanctum, Spatie RBAC, PHPUnit</p>
           <ul>
             <li>Built modular API-only Laravel 12 services: Sanctum access/refresh token rotation, multi-tenant active-entity switching and Spatie Teams RBAC middleware.</li>
             <li>Implemented warehouse (stock opname, audit trail), front desk (Customer 360, AR aging, blacklist guard) and ledger reporting APIs (general ledger, trial balance, financial statements).</li>
@@ -98,9 +97,9 @@
         <article class="entry">
           <div class="entry-head">
             <h3>Academic Research Assistant <span class="at">Universitas Negeri Yogyakarta</span></h3>
-            <span class="when">Apr 2026 – now</span>
+            <span class="when">Apr 2026 – Present</span>
           </div>
-          <p class="stack">Python, NLP, C++/Arduino, ESP32, LoRa</p>
+          <p class="stack">Technologies: Python, NLP, C++/Arduino, ESP32, LoRa</p>
           <ul>
             <li>Python pipelines for scheduled Bloomberg macroeconomic news scraping, text cleaning and sentiment modelling for BRICS currency forecasting.</li>
             <li>ESP32 and LoRa firmware plus field stress tests for bit error rate and signal integrity.</li>
@@ -120,14 +119,15 @@
     </section>
 
     <section class="block">
-      <h2 class="label">Projects</h2>
+      <h2>Projects</h2>
       <div class="block-body">
         <article class="entry">
           <div class="entry-head">
             <h3>SRGate PKM portal <span class="at">PKM Center UNY</span></h3>
             <span class="when">2026</span>
           </div>
-          <p class="stack">React 19, Vite, Tailwind CSS v4, Laravel 10, Kafka, Firebase Cloud Messaging <a class="url" href="https://srgate.kemahasiswaan.uny.ac.id" target="_blank" rel="noopener">srgate.kemahasiswaan.uny.ac.id</a></p>
+          <p class="stack">Technologies: React 19, Vite, Tailwind CSS v4, Laravel 10, Kafka, Firebase Cloud Messaging</p>
+          <p class="stack">Link: <a class="url" href="https://srgate.kemahasiswaan.uny.ac.id" target="_blank" rel="noopener">srgate.kemahasiswaan.uny.ac.id</a></p>
           <ul>
             <li>Rebuilt the interface for seven roles (admin, student, lecturer, reviewer, operator, delegator, PKMC division) and the landing page: one visual system, tables that become expandable rows on phones, and transform/opacity-only motion for entry-level Android devices.</li>
             <li>Added web push notifications with FCM: a push-worker service on the Kafka pipeline, devices stored per token (up to 20 per account) and removed on logout.</li>
@@ -140,7 +140,7 @@
             <h3>Tool Room &amp; Inventory ERP <span class="at">PT YPTI · Kembara Hackathon</span></h3>
             <span class="when">2026</span>
           </div>
-          <p class="stack">Next.js 16, React 19, TypeScript, Prisma, PostgreSQL 16, PWA, Electron, Docker</p>
+          <p class="stack">Technologies: Next.js 16, React 19, TypeScript, Prisma, PostgreSQL 16, PWA, Electron, Docker</p>
           <ul>
             <li>Prisma schema and migrations on PostgreSQL 16 for 10+ models: QR-tagged tools, remaining tool life, two-way loans, shift handovers and an audit log.</li>
             <li>Mobile-first PWA with camera and USB QR scanning, Excel import/export and an Electron build, deployed with Docker Compose, Caddy, Cloudflare Tunnel and daily pg_dump backups.</li>
@@ -152,7 +152,8 @@
             <h3>SRGATE Trimmer <span class="at">Video &amp; audio clipping platform</span></h3>
             <span class="when">2026</span>
           </div>
-          <p class="stack">Next.js 16, Django 5, DRF, FFmpeg 7.1, yt-dlp, Docker, Nginx <a class="url" href="https://srgate.kemahasiswaan.uny.ac.id/trimmer/" target="_blank" rel="noopener">srgate.kemahasiswaan.uny.ac.id/trimmer</a></p>
+          <p class="stack">Technologies: Next.js 16, Django 5, DRF, FFmpeg 7.1, yt-dlp, Docker, Nginx</p>
+          <p class="stack">Link: <a class="url" href="https://srgate.kemahasiswaan.uny.ac.id/trimmer/" target="_blank" rel="noopener">srgate.kemahasiswaan.uny.ac.id/trimmer</a></p>
           <ul>
             <li>Player and range slider kept in sync both ways, behind Google OAuth2 SSO for UNY accounts; Django + FFmpeg backend trims DASH/HLS streams up to 4K with async job progress and automatic clean-up.</li>
           </ul>
@@ -163,7 +164,8 @@
             <h3>Sangkara <span class="at">Web-IoT telemetry · LIDM</span></h3>
             <span class="when">2026</span>
           </div>
-          <p class="stack">Node.js, Express, MQTT (HiveMQ), MySQL, Next.js, ESP32 <a class="url" href="https://sangkara.irmajetson.my.id" target="_blank" rel="noopener">sangkara.irmajetson.my.id</a></p>
+          <p class="stack">Technologies: Node.js, Express, MQTT (HiveMQ), MySQL, Next.js, ESP32</p>
+          <p class="stack">Link: <a class="url" href="https://sangkara.irmajetson.my.id" target="_blank" rel="noopener">sangkara.irmajetson.my.id</a></p>
           <ul>
             <li>REST API and MQTT gateway (QoS 1) for two-way telemetry between ESP32 nodes and the web, with real-time analytics endpoints behind a Next.js dashboard.</li>
           </ul>
@@ -174,7 +176,7 @@
             <h3>UNITY UNY <span class="at">Campus mobile app</span></h3>
             <span class="when">2026</span>
           </div>
-          <p class="stack">React Native (Expo), TypeScript, OpenAPI 3, Jest, ESLint</p>
+          <p class="stack">Technologies: React Native (Expo), TypeScript, OpenAPI 3, Jest, ESLint</p>
           <ul>
             <li>Multi-role app with 11 screens for students, lecturers, staff and parents, built on a service layer typed against an OpenAPI 3 contract and checked in CI.</li>
           </ul>
@@ -185,7 +187,7 @@
             <h3>INFINITE AI <span class="at">Campus knowledge RAG service</span></h3>
             <span class="when">2026</span>
           </div>
-          <p class="stack">FastAPI, PostgreSQL (asyncpg), Redis, FastEmbed, Docker, MCP</p>
+          <p class="stack">Technologies: FastAPI, PostgreSQL (asyncpg), Redis, FastEmbed, Docker, MCP</p>
           <ul>
             <li>Async hybrid vector and keyword retrieval with per-document visibility, Redis response cache, multi-provider LLM routing and an MCP server.</li>
           </ul>
@@ -196,7 +198,8 @@
             <h3>Cendekia <span class="at">arXiv research digest</span></h3>
             <span class="when">2026</span>
           </div>
-          <p class="stack">Python, APScheduler, SQLite WAL, Nginx, Telegram Bot <a class="url" href="https://srgate.kemahasiswaan.uny.ac.id/cendekia" target="_blank" rel="noopener">srgate.kemahasiswaan.uny.ac.id/cendekia</a></p>
+          <p class="stack">Technologies: Python, APScheduler, SQLite WAL, Nginx, Telegram Bot</p>
+          <p class="stack">Link: <a class="url" href="https://srgate.kemahasiswaan.uny.ac.id/cendekia" target="_blank" rel="noopener">srgate.kemahasiswaan.uny.ac.id/cendekia</a></p>
           <ul>
             <li>Scheduled crawler, SQLite index, REST bridge and Telegram bot serving papers to a web reader, all inside 128 MB of memory.</li>
           </ul>
@@ -207,7 +210,7 @@
             <h3>Edge Hub <span class="at">Jetson Nano automation server</span></h3>
             <span class="when">2026</span>
           </div>
-          <p class="stack">Docker Compose, PostgreSQL 16, n8n, Cloudflare Tunnel, Linux</p>
+          <p class="stack">Technologies: Docker Compose, PostgreSQL 16, n8n, Cloudflare Tunnel, Linux</p>
           <ul>
             <li>n8n, PostgreSQL and a WhatsApp webhook gateway on ARM64, reachable through Cloudflare Tunnel without a static public IP.</li>
           </ul>
@@ -216,12 +219,12 @@
     </section>
 
     <section class="block">
-      <h2 class="label">Leadership</h2>
+      <h2>Leadership Experience</h2>
       <div class="block-body">
         <article class="entry">
           <div class="entry-head">
             <h3>President <span class="at">UKM RESTEK, INFINITE division, UNY</span></h3>
-            <span class="when">Dec 2025 – now</span>
+            <span class="when">Dec 2025 – Present</span>
           </div>
           <ul>
             <li>Leads the Python/AI project lab and national competition mentoring (Gemastik, LIDM, Satria Data), and maintains INFINITE's Laravel 13 + Next.js 16 platform with k6 load-test plans.</li>
@@ -240,31 +243,27 @@
     </section>
 
     <section class="block">
-      <h2 class="label">Education</h2>
+      <h2>Education</h2>
       <div class="block-body">
         <article class="entry">
           <div class="entry-head">
             <h3>B.Sc. Information Technology <span class="at">Universitas Negeri Yogyakarta</span></h3>
-            <span class="when">Jul 2024 – now</span>
+            <span class="when">Jul 2024 – Present</span>
           </div>
-          <p class="stack">GPA 3.87 / 4.00. Web application engineering, database systems, network administration, cybersecurity, machine learning.</p>
+          <p>GPA 3.87 / 4.00. Web application engineering, database systems, network administration, cybersecurity, machine learning.</p>
         </article>
       </div>
     </section>
 
     <section class="block">
-      <h2 class="label">Skills</h2>
+      <h2>Skills</h2>
       <div class="block-body">
-        <dl class="skills">
-          <dt>Backend &amp; APIs</dt>
-          <dd>Node.js, Express, Laravel, Django / DRF, FastAPI, REST, OpenAPI, OAuth2 / Sanctum, WebSockets, Socket.IO</dd>
-          <dt>Data &amp; messaging</dt>
-          <dd>PostgreSQL 16, Prisma, MySQL, MongoDB, Redis, BullMQ, Laravel Horizon, MQTT</dd>
-          <dt>Frontend &amp; mobile</dt>
-          <dd>React 19, Next.js, TanStack Start, TypeScript, Tailwind CSS, PWA, React Native (Expo)</dd>
-          <dt>Infra &amp; media</dt>
-          <dd>Docker &amp; Compose, Nginx, Caddy, Cloudflare Tunnel, Linux, FFmpeg (DASH/HLS), GitHub Actions</dd>
-        </dl>
+        <ul class="skills">
+          <li><strong>Backend &amp; APIs:</strong> Node.js, Express, Laravel, Django / DRF, FastAPI, REST, OpenAPI, OAuth2 / Sanctum, WebSockets, Socket.IO</li>
+          <li><strong>Data &amp; messaging:</strong> PostgreSQL 16, Prisma, MySQL, MongoDB, Redis, BullMQ, Laravel Horizon, MQTT</li>
+          <li><strong>Frontend &amp; mobile:</strong> React 19, Next.js, TanStack Start, TypeScript, Tailwind CSS, PWA, React Native (Expo)</li>
+          <li><strong>Infra &amp; media:</strong> Docker &amp; Compose, Nginx, Caddy, Cloudflare Tunnel, Linux, FFmpeg (DASH/HLS), GitHub Actions</li>
+        </ul>
       </div>
     </section>
     </div>
