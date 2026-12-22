@@ -63,7 +63,10 @@ button { font: inherit; color: inherit; background: none; cursor: pointer; }
 }
 
 /* Document */
-.cv { max-width: var(--max); margin: 0 auto; padding: clamp(1.5rem, 4.5vw, 3.5rem) var(--pad) clamp(3rem, 7vw, 5rem); }
+.cv { max-width: var(--max); margin: 0 auto; padding: clamp(0.5rem, 2vw, 1.5rem) var(--pad) clamp(3rem, 7vw, 5rem); }
+/* Quiet way back, same as "Home" on Explore and "All apps" on the app pages */
+.cv-back { display: inline-block; padding: 0.75rem 0; margin: clamp(0.5rem, 2vw, 1.5rem) 0 clamp(0.5rem, 2vw, 1.5rem); transition: color 200ms var(--ease); }
+@media (hover: hover) { .cv-back:hover { color: var(--bone); } }
 
 .cv-head { padding-bottom: clamp(2rem, 5vw, 3rem); }
 .cv-name {
@@ -141,7 +144,7 @@ button { font: inherit; color: inherit; background: none; cursor: pointer; }
     color-scheme: light;
   }
   body { font-size: 8.9pt; line-height: 1.4; }
-  .bar, .foot, .save { display: none; }
+  .bar, .foot, .save, .cv-back { display: none; }
   .cv { max-width: none; padding: 0; }
   .cv-head { padding-bottom: 12pt; animation: none; }
   .cv-name { font-size: 22pt; max-width: none; margin-top: 4pt; }
