@@ -50,17 +50,6 @@ button { font: inherit; color: inherit; background: none; cursor: pointer; }
   background: var(--ink);
 }
 .bar-name { justify-self: start; font-weight: 500; font-size: 0.9375rem; letter-spacing: -0.01em; }
-/* Separate pill back to the landing on the inner pages, top left where back usually is; the name stays plain */
-.bar-start { justify-self: start; display: flex; align-items: center; gap: 14px; min-width: 0; }
-.bar-home {
-  display: inline-flex; align-items: center; gap: 6px;
-  height: 36px; padding: 0 14px; border: 1px solid var(--line); border-radius: 999px;
-  font-size: 0.875rem; font-weight: 500; color: var(--bone); white-space: nowrap;
-  position: relative; transition: border-color 200ms var(--ease), transform 160ms var(--ease);
-}
-.bar-home::before { content: ""; position: absolute; inset: -4px; }
-.bar-home:active { transform: scale(0.97); }
-@media (hover: hover) { .bar-home:hover { border-color: var(--bone-faint); } }
 .bar-links { display: flex; gap: 0.5rem; }
 .bar-links a { padding: 11px 12px; font-size: 0.9375rem; line-height: 22px; color: var(--bone-muted); text-underline-offset: 7px; transition: color 200ms var(--ease); }
 .bar-links a[aria-current] { color: var(--bone); text-decoration: underline; text-decoration-thickness: 1px; }
@@ -137,10 +126,6 @@ button { font: inherit; color: inherit; background: none; cursor: pointer; }
 @media (max-width: 520px) {
   .bar { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 0; padding: 10px var(--pad) 2px; }
   .bar-name { justify-self: center; }
-  /* With the home pill: pill and name on the left, links on their own row */
-  .bar:has(.bar-home) { justify-items: stretch; row-gap: 2px; padding-top: 8px; }
-  .bar-start { justify-self: start; }
-  .bar:has(.bar-home) .bar-links { justify-self: center; }
   .bar-links { gap: 0; }
 }
 
