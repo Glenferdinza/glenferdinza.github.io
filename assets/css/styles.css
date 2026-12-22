@@ -301,7 +301,9 @@ ol, ul { list-style: none; }
 @media (max-width: 520px) {
   .app-shots { grid-template-columns: minmax(0, 1fr); }
   .app-shots > :first-child { display: none; }
-  .app-shots img, .app-shots video { aspect-ratio: 1; object-fit: cover; object-position: top; }
+  /* Whole phone clip, no crop: full width, but never taller than about 3/4 of the screen */
+  .app-shots { justify-items: center; }
+  .app-shots img, .app-shots video { width: min(100%, 37.5svh); aspect-ratio: 1 / 2; }
   /* Phone: name over the links, both centered */
   .bar { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 0; padding: 10px var(--pad) 2px; }
   .bar-name { justify-self: center; }
