@@ -49,7 +49,10 @@ button { font: inherit; color: inherit; background: none; cursor: pointer; }
   max-width: 1200px; margin: 0 auto; padding: 8px var(--pad);
   background: var(--ink);
 }
-.bar-name { font-weight: 500; font-size: 0.9375rem; letter-spacing: -0.01em; }
+.bar-name { justify-self: start; padding: 11px 0; font-weight: 500; font-size: 0.9375rem; line-height: 22px; letter-spacing: -0.01em;
+  /* Same faint underline the other text links use, so the name reads as the way home on touch too */
+  text-decoration: underline; text-decoration-color: var(--bone-faint); text-decoration-thickness: 1px; text-underline-offset: 7px; transition: text-decoration-color 200ms var(--ease); }
+@media (hover: hover) { .bar-name:hover { text-decoration-color: var(--bone); } }
 .bar-links { display: flex; gap: 0.5rem; }
 .bar-links a { padding: 11px 12px; font-size: 0.9375rem; line-height: 22px; color: var(--bone-muted); text-underline-offset: 7px; transition: color 200ms var(--ease); }
 .bar-links a[aria-current] { color: var(--bone); text-decoration: underline; text-decoration-thickness: 1px; }
@@ -125,6 +128,7 @@ button { font: inherit; color: inherit; background: none; cursor: pointer; }
 
 @media (max-width: 520px) {
   .bar { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 0; padding: 10px var(--pad) 2px; }
+  .bar-name { justify-self: center; padding: 4px 0; }
   .bar-links { gap: 0; }
 }
 
