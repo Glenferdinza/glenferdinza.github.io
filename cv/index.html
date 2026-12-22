@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Serif:ital,wght@0,300;1,300&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=18">
+  <link rel="stylesheet" href="style.css?v=19">
 </head>
 <body>
   <header class="bar">
@@ -36,7 +36,11 @@
   </header>
 
   <main class="cv">
-    <a class="cv-back label" href="../">&larr; Home</a>
+    <div class="cv-tools">
+      <a class="cv-back label" href="../">&larr; Home</a>
+      <button class="save" type="button" id="save-pdf">Save as PDF</button>
+    </div>
+    <div class="sheet">
     <header class="cv-head">
       <p class="label">Curriculum vitae <span class="sep">/</span> updated Dec 2026</p>
       <h1 class="cv-name">Glenferdinza Aghis Asyadda Rayndika Efian</h1>
@@ -48,7 +52,6 @@
         <li><a href="https://github.com/Glenferdinza" target="_blank" rel="noopener">github.com/Glenferdinza</a></li>
         <li><a href="https://glen-dev.vercel.app" target="_blank" rel="noopener">glen-dev.vercel.app</a></li>
       </ul>
-      <button class="save" type="button" id="save-pdf">Save as PDF</button>
     </header>
 
     <section class="block">
@@ -264,6 +267,7 @@
         </dl>
       </div>
     </section>
+    </div>
   </main>
 
   <footer class="foot label">
