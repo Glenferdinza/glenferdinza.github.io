@@ -100,10 +100,17 @@ ol, ul { list-style: none; }
   padding: 8px var(--pad);
   background: var(--ink);
 }
-.bar-name { justify-self: start; padding: 11px 0; font-weight: 500; font-size: 0.9375rem; line-height: 22px; letter-spacing: -0.01em;
-  /* Same faint underline the other text links use, so the name reads as the way home on touch too */
-  text-decoration: underline; text-decoration-color: var(--bone-faint); text-decoration-thickness: 1px; text-underline-offset: 7px; transition: text-decoration-color 200ms var(--ease); }
-@media (hover: hover) { .bar-name:hover { text-decoration-color: var(--bone); } }
+.bar-name { justify-self: start; font-weight: 500; font-size: 0.9375rem; letter-spacing: -0.01em; }
+/* Separate pill back to the landing on the inner pages; the name stays plain */
+.bar-home {
+  justify-self: end; display: inline-flex; align-items: center; gap: 6px;
+  height: 36px; padding: 0 14px; border: 1px solid var(--line); border-radius: 999px;
+  font-size: 0.875rem; font-weight: 500; color: var(--bone); white-space: nowrap;
+  position: relative; transition: border-color 200ms var(--ease), transform 160ms var(--ease);
+}
+.bar-home::before { content: ""; position: absolute; inset: -4px; }
+.bar-home:active { transform: scale(0.97); }
+@media (hover: hover) { .bar-home:hover { border-color: var(--bone-faint); } }
 .bar-links { display: flex; gap: 0.5rem; }
 .bar-links a { padding: 11px 12px; font-size: 0.9375rem; line-height: 22px; color: var(--bone-muted); text-underline-offset: 7px; transition: color 200ms var(--ease); }
 .bar-links a[aria-current] { color: var(--bone); text-decoration: underline; text-decoration-thickness: 1px; }
@@ -297,7 +304,11 @@ ol, ul { list-style: none; }
   .app-shots img, .app-shots video { aspect-ratio: 1; object-fit: cover; object-position: top; }
   /* Phone: name over the links, both centered */
   .bar { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 0; padding: 10px var(--pad) 2px; }
-  .bar-name { justify-self: center; padding: 4px 0; }
+  .bar-name { justify-self: center; }
+  /* With the home pill: name left, pill right, links on their own row */
+  .bar:has(.bar-home) { grid-template-columns: minmax(0, 1fr) auto; justify-items: stretch; row-gap: 2px; padding-top: 8px; }
+  .bar:has(.bar-home) .bar-name { justify-self: start; }
+  .bar:has(.bar-home) .bar-links { grid-column: 1 / -1; grid-row: 2; justify-self: center; }
   .bar-links { gap: 0; }
   .hero .sep { display: none; }
   .place { display: block; }
