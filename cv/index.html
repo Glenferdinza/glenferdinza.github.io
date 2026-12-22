@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20">
+  <link rel="stylesheet" href="style.css?v=21">
 </head>
 <body>
   <header class="bar">
@@ -41,231 +41,105 @@
       <button class="save" type="button" id="save-pdf">Save as PDF</button>
     </div>
     <div class="sheet">
-    <header class="cv-head">
+      <header>
       <h1 class="cv-name">Glenferdinza Aghis Asyadda Rayndika Efian</h1>
-      <p class="cv-role">Backend &amp; full-stack engineer</p>
-      <ul class="cv-contact">
-        <li>Yogyakarta / Temanggung, Indonesia</li>
-        <li><a href="mailto:glenferdinza21@gmail.com">glenferdinza21@gmail.com</a></li>
-        <li><a href="https://www.linkedin.com/in/glenferdinza-efian" target="_blank" rel="noopener">linkedin.com/in/glenferdinza-efian</a></li>
-        <li><a href="https://github.com/Glenferdinza" target="_blank" rel="noopener">github.com/Glenferdinza</a></li>
-        <li><a href="https://glen-dev.vercel.app" target="_blank" rel="noopener">glen-dev.vercel.app</a></li>
-      </ul>
-    </header>
-
-    <section class="block">
-      <h2>Summary</h2>
-      <div class="block-body">
-        <p class="summary">
-          Information Technology student at Universitas Negeri Yogyakarta (GPA 3.87) working on backend and full-stack systems.
-          Currently a full-stack intern on PurrStation, an IoT street-cat feeder that people watch live and feed from the web.
-          Hands-on with REST APIs (Node.js/Express, Laravel, Django, FastAPI), PostgreSQL and Prisma, Redis and BullMQ queues,
-          MQTT telemetry, React/Next.js interfaces and Docker deployments.
-        </p>
+      <p class="cv-headline">Software Engineer &amp; AI Engineer</p>
+      <p class="cv-contact"><span>Yogyakarta / Temanggung, Indonesia</span><span><a href="mailto:glenferdinzaaghis.2024@student.uny.ac.id">glenferdinzaaghis.2024@student.uny.ac.id</a></span></p>
+      <p class="cv-contact"><span><a href="https://linkedin.com/in/glenferdinza-efian" target="_blank" rel="noopener">linkedin.com/in/glenferdinza-efian</a></span><span><a href="https://github.com/glenferdinza" target="_blank" rel="noopener">github.com/glenferdinza</a></span><span><a href="https://glen-dev.vercel.app" target="_blank" rel="noopener">glen-dev.vercel.app</a></span></p>
+      </header>
+      <section class="cv-sec"><h2>Professional Summary</h2><p class="cv-summary">Information Technology undergraduate at Universitas Negeri Yogyakarta (GPA 3.87), currently a Software Developer Intern at Berikan Protein Initiative working on PurrStation, an IoT feeding platform. Software and AI engineer with hands-on experience architecting RESTful APIs (Node.js/Express.js, Laravel, Django, FastAPI), retrieval-augmented AI services (hybrid vector search, LLM routing), relational schemas and migrations (PostgreSQL 16, Prisma ORM, MySQL), Redis and BullMQ queues, real-time MQTT telemetry and React/Next.js mobile-first PWAs, alongside FFmpeg/DASH-HLS media pipelines and containerized Docker deployments.</p></section>
+      <section class="cv-sec"><h2>Education</h2>
+      <div class="cv-item">
+      <div class="cv-top"><b>Universitas Negeri Yogyakarta | B.Sc. in Information Technology</b><span>Jul 2024 - Present</span></div>
+      <div class="cv-top cv-line"><span>Coursework: Web Application Engineering, Database Systems, Network Administration, Cybersecurity, Machine Learning</span><span>GPA: 3.87 / 4.00</span></div>
+      </div></section>
+      <section class="cv-sec"><h2>Work &amp; Research Experience</h2>
+      <div class="cv-item">
+      <div class="cv-top"><b>Software Developer Intern | Berikan Protein Initiative (PurrStation)</b><span>Nov 2026 - Present</span></div>
+      <p class="cv-line">IoT Street-Animal Feeding Platform (Node.js, TypeScript, Express, Prisma, PostgreSQL 16, Redis, BullMQ, MQTT)</p>
+      <ul><li>Ship features across the donor web app, the Express + Prisma API and the admin dashboard of a smart street-cat feeder with a live camera.</li>
+      <li>Built cat detection end to end: IR motion events over MQTT start the stream on demand, a YOLO11n ONNX service logs sightings, and favourites get push notifications with per-user daily caps.</li>
+      <li>Worked on DOKU and PayPal top-ups, feeding portions, per-feeder live chat, GPS-based feeder locations, and a dark theme with a guided onboarding tour for web and admin.</li></ul>
       </div>
-    </section>
-
-    <section class="block">
-      <h2>Work Experience</h2>
-      <div class="block-body">
-        <article class="entry">
-          <div class="entry-head">
-            <h3>Full-Stack Developer Intern <span class="at">Berikan Protein Initiative · PurrStation</span></h3>
-            <span class="when">Nov 2026 – Present</span>
-          </div>
-          <p class="stack">Technologies: React 19, TanStack Start, Express, Prisma, PostgreSQL, BullMQ, Redis, MQTT, Socket.IO, ESP32-P4, Docker</p>
-          <ul>
-            <li>Ship features across the donor web app, the Express + Prisma API and the admin dashboard of a smart street-cat feeder with a live camera.</li>
-            <li>Built cat detection end to end: IR motion events over MQTT start the stream on demand, a YOLO11n ONNX service logs sightings, and favourites get push notifications with per-user daily caps.</li>
-            <li>Worked on DOKU and PayPal top-ups, feeding portions, per-feeder live chat, GPS-based feeder locations, and a dark theme with a guided onboarding tour for web and admin.</li>
-          </ul>
-        </article>
-
-        <article class="entry">
-          <div class="entry-head">
-            <h3>Backend Developer Intern <span class="at">PT Madana · Titian ERP</span></h3>
-            <span class="when">Aug 2026 – Oct 2026</span>
-          </div>
-          <p class="stack">Technologies: Laravel 12, MySQL, Sanctum, Spatie RBAC, PHPUnit</p>
-          <ul>
-            <li>Built modular API-only Laravel 12 services: Sanctum access/refresh token rotation, multi-tenant active-entity switching and Spatie Teams RBAC middleware.</li>
-            <li>Implemented warehouse (stock opname, audit trail), front desk (Customer 360, AR aging, blacklist guard) and ledger reporting APIs (general ledger, trial balance, financial statements).</li>
-            <li>Hardened the API with login rate limits, IDOR and privilege checks and CSV formula sanitisation (CWE-1236), covered by PHPUnit feature and authorisation tests.</li>
-          </ul>
-        </article>
-
-        <article class="entry">
-          <div class="entry-head">
-            <h3>Academic Research Assistant <span class="at">Universitas Negeri Yogyakarta</span></h3>
-            <span class="when">Apr 2026 – Present</span>
-          </div>
-          <p class="stack">Technologies: Python, NLP, C++/Arduino, ESP32, LoRa</p>
-          <ul>
-            <li>Python pipelines for scheduled Bloomberg macroeconomic news scraping, text cleaning and sentiment modelling for BRICS currency forecasting.</li>
-            <li>ESP32 and LoRa firmware plus field stress tests for bit error rate and signal integrity.</li>
-          </ul>
-        </article>
-
-        <article class="entry">
-          <div class="entry-head">
-            <h3>Data Pipeline &amp; Automation Coordinator <span class="at">PKM Center &amp; Kemahasiswaan UNY</span></h3>
-            <span class="when">Apr 2025 – May 2026</span>
-          </div>
-          <ul>
-            <li>Python REST client and Selenium pipelines that validated, normalised and batch-uploaded 14,000+ student achievement records to Simkatmawa, alongside managing 700+ PKM proposals.</li>
-          </ul>
-        </article>
+      <div class="cv-item">
+      <div class="cv-top"><b>Backend Developer Intern | PT Madana (Titian ERP System)</b><span>Aug 2026 - Oct 2026</span></div>
+      <p class="cv-line">Modular Enterprise Resource Planning Backend (Laravel 12, MySQL, Sanctum, Spatie RBAC)</p>
+      <ul><li>Architected modular Laravel 12 API-only services covering Core Authentication (access/refresh token rotation via Sanctum), multi-tenancy active-entity switching, and Spatie Teams RBAC privilege middleware.</li>
+      <li>Implemented domain APIs for Warehouse Operations (stock opname, physical realization, audit trail), Frontdesk Monitoring (Customer 360, AR aging, blacklist guard), and Financial Ledger Reporting (general ledger, trial balance, financial statements).</li>
+      <li>Enforced API security hardening (login rate limiting, IDOR/privilege checks, and CWE-1236 CSV formula sanitization), verified with automated PHPUnit feature and authorization tests.</li></ul>
       </div>
-    </section>
-
-    <section class="block">
-      <h2>Projects</h2>
-      <div class="block-body">
-        <article class="entry">
-          <div class="entry-head">
-            <h3>SRGate PKM portal <span class="at">PKM Center UNY</span></h3>
-            <span class="when">2026</span>
-          </div>
-          <p class="stack">Technologies: React 19, Vite, Tailwind CSS v4, Laravel 10, Kafka, Firebase Cloud Messaging</p>
-          <p class="stack">Link: <a class="url" href="https://srgate.kemahasiswaan.uny.ac.id" target="_blank" rel="noopener">srgate.kemahasiswaan.uny.ac.id</a></p>
-          <ul>
-            <li>Rebuilt the interface for seven roles (admin, student, lecturer, reviewer, operator, delegator, PKMC division) and the landing page: one visual system, tables that become expandable rows on phones, and transform/opacity-only motion for entry-level Android devices.</li>
-            <li>Added web push notifications with FCM: a push-worker service on the Kafka pipeline, devices stored per token (up to 20 per account) and removed on logout.</li>
-            <li>Built portal features: first-run guided tour, role switching, a pinnable sidebar, PKMC division routes for Timeline/FAQ and CSV export, and admin control over which Hibah Ide years students see, with feature tests.</li>
-          </ul>
-        </article>
-
-        <article class="entry">
-          <div class="entry-head">
-            <h3>Tool Room &amp; Inventory ERP <span class="at">PT YPTI · Kembara Hackathon</span></h3>
-            <span class="when">2026</span>
-          </div>
-          <p class="stack">Technologies: Next.js 16, React 19, TypeScript, Prisma, PostgreSQL 16, PWA, Electron, Docker</p>
-          <ul>
-            <li>Prisma schema and migrations on PostgreSQL 16 for 10+ models: QR-tagged tools, remaining tool life, two-way loans, shift handovers and an audit log.</li>
-            <li>Mobile-first PWA with camera and USB QR scanning, Excel import/export and an Electron build, deployed with Docker Compose, Caddy, Cloudflare Tunnel and daily pg_dump backups.</li>
-          </ul>
-        </article>
-
-        <article class="entry">
-          <div class="entry-head">
-            <h3>SRGATE Trimmer <span class="at">Video &amp; audio clipping platform</span></h3>
-            <span class="when">2026</span>
-          </div>
-          <p class="stack">Technologies: Next.js 16, Django 5, DRF, FFmpeg 7.1, yt-dlp, Docker, Nginx</p>
-          <p class="stack">Link: <a class="url" href="https://srgate.kemahasiswaan.uny.ac.id/trimmer/" target="_blank" rel="noopener">srgate.kemahasiswaan.uny.ac.id/trimmer</a></p>
-          <ul>
-            <li>Player and range slider kept in sync both ways, behind Google OAuth2 SSO for UNY accounts; Django + FFmpeg backend trims DASH/HLS streams up to 4K with async job progress and automatic clean-up.</li>
-          </ul>
-        </article>
-
-        <article class="entry">
-          <div class="entry-head">
-            <h3>Sangkara <span class="at">Web-IoT telemetry · LIDM</span></h3>
-            <span class="when">2026</span>
-          </div>
-          <p class="stack">Technologies: Node.js, Express, MQTT (HiveMQ), MySQL, Next.js, ESP32</p>
-          <p class="stack">Link: <a class="url" href="https://sangkara.irmajetson.my.id" target="_blank" rel="noopener">sangkara.irmajetson.my.id</a></p>
-          <ul>
-            <li>REST API and MQTT gateway (QoS 1) for two-way telemetry between ESP32 nodes and the web, with real-time analytics endpoints behind a Next.js dashboard.</li>
-          </ul>
-        </article>
-
-        <article class="entry">
-          <div class="entry-head">
-            <h3>UNITY UNY <span class="at">Campus mobile app</span></h3>
-            <span class="when">2026</span>
-          </div>
-          <p class="stack">Technologies: React Native (Expo), TypeScript, OpenAPI 3, Jest, ESLint</p>
-          <ul>
-            <li>Multi-role app with 11 screens for students, lecturers, staff and parents, built on a service layer typed against an OpenAPI 3 contract and checked in CI.</li>
-          </ul>
-        </article>
-
-        <article class="entry">
-          <div class="entry-head">
-            <h3>INFINITE AI <span class="at">Campus knowledge RAG service</span></h3>
-            <span class="when">2026</span>
-          </div>
-          <p class="stack">Technologies: FastAPI, PostgreSQL (asyncpg), Redis, FastEmbed, Docker, MCP</p>
-          <ul>
-            <li>Async hybrid vector and keyword retrieval with per-document visibility, Redis response cache, multi-provider LLM routing and an MCP server.</li>
-          </ul>
-        </article>
-
-        <article class="entry">
-          <div class="entry-head">
-            <h3>Cendekia <span class="at">arXiv research digest</span></h3>
-            <span class="when">2026</span>
-          </div>
-          <p class="stack">Technologies: Python, APScheduler, SQLite WAL, Nginx, Telegram Bot</p>
-          <p class="stack">Link: <a class="url" href="https://srgate.kemahasiswaan.uny.ac.id/cendekia" target="_blank" rel="noopener">srgate.kemahasiswaan.uny.ac.id/cendekia</a></p>
-          <ul>
-            <li>Scheduled crawler, SQLite index, REST bridge and Telegram bot serving papers to a web reader, all inside 128 MB of memory.</li>
-          </ul>
-        </article>
-
-        <article class="entry">
-          <div class="entry-head">
-            <h3>Edge Hub <span class="at">Jetson Nano automation server</span></h3>
-            <span class="when">2026</span>
-          </div>
-          <p class="stack">Technologies: Docker Compose, PostgreSQL 16, n8n, Cloudflare Tunnel, Linux</p>
-          <ul>
-            <li>n8n, PostgreSQL and a WhatsApp webhook gateway on ARM64, reachable through Cloudflare Tunnel without a static public IP.</li>
-          </ul>
-        </article>
+      <div class="cv-item">
+      <div class="cv-top"><b>Academic Research Assistant | Universitas Negeri Yogyakarta</b><span>Apr 2026 - Present</span></div>
+      <p class="cv-line">BRICS Macroeconomic Sentiment NLP &amp; Wireless LoRa IoT Telemetry</p>
+      <ul><li>Built automated Python data ingestion pipelines for scheduled Bloomberg macroeconomic news scraping, large-scale text cleaning, and NLP sentiment modeling integrated into currency forecasting.</li>
+      <li>Developed embedded C++/Arduino firmware for ESP32 &amp; LoRa long-range nodes and engineered field stress-testing workflows for Bit Error Rate (BER) and signal integrity analysis.</li></ul>
       </div>
-    </section>
-
-    <section class="block">
-      <h2>Leadership Experience</h2>
-      <div class="block-body">
-        <article class="entry">
-          <div class="entry-head">
-            <h3>President <span class="at">UKM RESTEK, INFINITE division, UNY</span></h3>
-            <span class="when">Dec 2025 – Present</span>
-          </div>
-          <ul>
-            <li>Leads the Python/AI project lab and national competition mentoring (Gemastik, LIDM, Satria Data), and maintains INFINITE's Laravel 13 + Next.js 16 platform with k6 load-test plans.</li>
-          </ul>
-        </article>
-        <article class="entry">
-          <div class="entry-head">
-            <h3>Google Student Ambassador <span class="at">Indonesia</span></h3>
-            <span class="when">Oct 2025 – Feb 2026</span>
-          </div>
-          <ul>
-            <li>Ran 16 campus campaigns on AI adoption and led Gemini Academy workshops.</li>
-          </ul>
-        </article>
+      <div class="cv-item">
+      <div class="cv-top"><b>Data Pipeline &amp; Automation Coordinator | PKM Center &amp; Kemahasiswaan UNY</b><span>Apr 2025 - May 2026</span></div>
+      <p class="cv-line">Simkatmawa National Reporting &amp; Internal Data Operations</p>
+      <ul><li>Engineered Python REST API client &amp; Selenium automation pipelines to validate, normalize, and batch-upload 14,000+ student achievement records into the official Simkatmawa portal, alongside managing 700+ PKM proposals.</li></ul>
+      </div></section>
+      <section class="cv-sec"><h2>Selected Technical Projects</h2>
+      <div class="cv-item">
+      <div class="cv-top"><b>SRGate PKM Portal (PKM Center UNY) | Full-Stack Developer</b><span>2026</span></div>
+      <p class="cv-line">React 19, Vite, Tailwind CSS v4, Laravel 10, Kafka, Firebase Cloud Messaging <a class="cv-link" href="https://srgate.kemahasiswaan.uny.ac.id" target="_blank" rel="noopener">srgate.kemahasiswaan.uny.ac.id</a></p>
+      <ul><li>Rebuilt the interface for seven roles (admin, student, lecturer, reviewer, operator, delegator, PKMC division) and the landing page: one visual system, tables that become expandable rows on phones, and transform/opacity-only motion for entry-level Android devices.</li>
+      <li>Added web push notifications with FCM: a push-worker service on the Kafka pipeline, devices stored per token (up to 20 per account) and removed on logout.</li>
+      <li>Built portal features: first-run guided tour, role switching, a pinnable sidebar, PKMC division routes for Timeline/FAQ and CSV export, and admin control over which Hibah Ide years students see, with feature tests.</li></ul>
       </div>
-    </section>
-
-    <section class="block">
-      <h2>Education</h2>
-      <div class="block-body">
-        <article class="entry">
-          <div class="entry-head">
-            <h3>B.Sc. Information Technology <span class="at">Universitas Negeri Yogyakarta</span></h3>
-            <span class="when">Jul 2024 – Present</span>
-          </div>
-          <p>GPA 3.87 / 4.00. Web application engineering, database systems, network administration, cybersecurity, machine learning.</p>
-        </article>
+      <div class="cv-item">
+      <div class="cv-top"><b>PT YPTI Tool Room &amp; Inventory ERP (Kembara Hackathon) | Software Developer</b><span>2026</span></div>
+      <p class="cv-line">Next.js 16, React 19, TypeScript, Prisma ORM, PostgreSQL 16, PWA, Docker, Electron</p>
+      <ul><li>Designed relational schemas and database migrations using Prisma ORM &amp; PostgreSQL 16 (10+ models tracking QR-coded tool units, remaining life minutes, two-way loan requests, shift handovers, and audit logs).</li>
+      <li>Built a mobile-first Progressive Web App (PWA) with a Service Worker network-only strategy for real-time /api/* inventory queries, QR webcam/USB scanning, Excel import/export, and Electron desktop distribution.</li>
+      <li>Containerized full-stack services with Docker Compose (PostgreSQL 16, Next.js standalone, Caddy HTTPS reverse proxy, Cloudflare Tunnel) and automated daily pg_dump backups.</li></ul>
       </div>
-    </section>
-
-    <section class="block">
-      <h2>Skills</h2>
-      <div class="block-body">
-        <ul class="skills">
-          <li><strong>Backend &amp; APIs:</strong> Node.js, Express, Laravel, Django / DRF, FastAPI, REST, OpenAPI, OAuth2 / Sanctum, WebSockets, Socket.IO</li>
-          <li><strong>Data &amp; messaging:</strong> PostgreSQL 16, Prisma, MySQL, MongoDB, Redis, BullMQ, Laravel Horizon, MQTT</li>
-          <li><strong>Frontend &amp; mobile:</strong> React 19, Next.js, TanStack Start, TypeScript, Tailwind CSS, PWA, React Native (Expo)</li>
-          <li><strong>Infra &amp; media:</strong> Docker &amp; Compose, Nginx, Caddy, Cloudflare Tunnel, Linux, FFmpeg (DASH/HLS), GitHub Actions</li>
-        </ul>
+      <div class="cv-item">
+      <div class="cv-top"><b>SRGATE Trimmer: Web Video &amp; Audio Processing Platform | Full-Stack Developer</b><span>2026</span></div>
+      <p class="cv-line">Next.js 16, React 19, TypeScript, Django 5, DRF, FFmpeg 7.1, yt-dlp, Docker, Nginx <a class="cv-link" href="https://srgate.kemahasiswaan.uny.ac.id/trimmer" target="_blank" rel="noopener">srgate.kemahasiswaan.uny.ac.id/trimmer</a></p>
+      <ul><li>Built a production media-clipping platform featuring a Next.js / React frontend player with bidirectional timestamp sync, range sliders, and Google OAuth2 UNY SSO authentication.</li>
+      <li>Engineered a containerized Django REST + FFmpeg 7.1 + yt-dlp backend performing DASH/HLS stream slicing up to 4K with FastStart optimization, async job progress polling (/api/progress/&lt;job_id&gt;/), and TTL file cleanup.</li></ul>
       </div>
-    </section>
+      <div class="cv-item">
+      <div class="cv-top"><b>Sangkara: Web-IoT Telemetry Platform (LIDM Competition) | IoT Backend Engineer</b><span>2026</span></div>
+      <p class="cv-line">Node.js, Express.js, MQTT (HiveMQ), MySQL, Next.js, ESP32 <a class="cv-link" href="https://sangkara.irmajetson.my.id" target="_blank" rel="noopener">sangkara.irmajetson.my.id</a></p>
+      <ul><li>Developed Node.js &amp; Express.js RESTful APIs and an MQTT pub/sub gateway (HiveMQ, QoS 1) enabling low-latency bidirectional telemetry between ESP32 hardware and the web platform.</li>
+      <li>Optimized relational MySQL telemetry schemas and built real-time analytics endpoints powering a Next.js + React monitoring dashboard.</li></ul>
+      </div>
+      <div class="cv-item">
+      <div class="cv-top"><b>UNITY UNY: Integrated Campus Mobile Portal | Mobile Developer</b><span>2026</span></div>
+      <p class="cv-line">React Native (Expo), React 19, TypeScript, OpenAPI 3, Jest, ESLint</p>
+      <ul><li>Implemented a mobile-first multi-role application (11 screens across student, lecturer, staff, and guardian roles) in React Native / TypeScript with WCAG reduced-motion accessibility.</li>
+      <li>Integrated mobile service layers against strict OpenAPI 3 contracts (paired with a PostgreSQL 16 + Laravel 13 backend and React 19 API Studio), enforced via Jest, ESLint, and CI typecheck gates.</li></ul>
+      </div>
+      <div class="cv-item">
+      <div class="cv-top"><b>Campus Academic Knowledge RAG Service (INFINITE AI) | Backend &amp; AI Engineer</b><span>2026</span></div>
+      <p class="cv-line">FastAPI, PostgreSQL (asyncpg), Redis, FastEmbed, Docker</p>
+      <ul><li>Built an asynchronous FastAPI RAG microservice implementing PostgreSQL (asyncpg) hybrid vector-keyword retrieval, visibility-scoped access filtering, and Markdown document ingestion.</li>
+      <li>Implemented Redis SHA-256 query response caching with configurable TTL, multi-provider LLM routing, and an MCP tool server.</li></ul>
+      </div>
+      <div class="cv-item">
+      <div class="cv-top"><b>Cendekia Research Intelligence &amp; ArXiv Crawler | Systems &amp; Backend Engineer</b><span>2026</span></div>
+      <p class="cv-line">Python (AsyncIO, APScheduler), REST Bridge API, SQLite WAL, Nginx Proxy Cache <a class="cv-link" href="https://srgate.kemahasiswaan.uny.ac.id/cendekia" target="_blank" rel="noopener">srgate.kemahasiswaan.uny.ac.id/cendekia</a></p>
+      <ul><li>Engineered a low-footprint (&lt;128 MB RAM) cron-scheduled research pipeline (APScheduler daily 07:00 WIB digest &amp; 2-hour checks), rate-limited crawler (1m-5y archive), and SQLite WAL indexing.</li>
+      <li>Built a REST Bridge API, LRU PDF cache manager, Telegram bot interface, and Nginx byte-range CORS PDF stream proxy serving academic papers to the web UI.</li></ul>
+      </div>
+      <div class="cv-item">
+      <div class="cv-top"><b>Edge Computing Server &amp; Automation Hub | Infrastructure &amp; Automation Engineer</b><span>2026</span></div>
+      <p class="cv-line">NVIDIA Jetson Nano, Docker Compose, PostgreSQL 16, n8n, Cloudflare Tunnel, Linux / SSH</p>
+      <ul><li>Deployed containerized Docker Compose workloads (n8n, PostgreSQL 16, WhatsApp webhook gateway) on ARM64 edge hardware, securely exposed via Cloudflare Tunnel without a static public IP.</li></ul>
+      </div></section>
+      <section class="cv-sec"><h2>Leadership &amp; Organization</h2>
+      <div class="cv-item">
+      <div class="cv-top"><b>President / Chairperson | UKM RESTEK, Division INFINITE (UNY)</b><span>Dec 2025 - Present</span></div>
+      <ul><li>Directed organizational strategy, Project Lab Python/AI curriculum, and national competition mentoring (Gemastik, LIDM, Satria Data).</li>
+      <li>Maintained INFINITE's core web ecosystem (Laravel 13, Laravel Horizon / Redis queues, ioredis, Next.js 16) and authored k6 multi-scenario load testing blueprints.</li></ul>
+      </div>
+      <div class="cv-item">
+      <div class="cv-top"><b>Google Student Ambassador (GSA) | Indonesia</b><span>Oct 2025 - Feb 2026</span></div>
+      <ul><li>Selected nationally to champion campus AI adoption; produced 16 integrated educational campaigns and led Gemini Academy technical workshops.</li></ul>
+      </div></section>
+      <section class="cv-sec"><h2>Technical Skills</h2><div class="cv-skills"><p><b>Backend &amp; APIs:</b> Node.js, Express.js, Laravel, Django / DRF, FastAPI, RESTful API, OpenAPI, OAuth2 / Sanctum, WebSockets, Socket.io.</p><p><b>AI &amp; Data:</b> Retrieval-augmented generation (hybrid vector + keyword search), FastEmbed, multi-provider LLM routing, MCP tool servers, NLP pipelines, Selenium, APScheduler.</p><p><b>Databases, Cache &amp; Messaging:</b> PostgreSQL 16, Prisma ORM (Schema &amp; Migrations), MySQL, MongoDB, Redis (Queue/Cache, ioredis, Laravel Horizon), BullMQ, MQTT (HiveMQ, EMQX).</p><p><b>Frontend &amp; Mobile:</b> React 19, Next.js 15/16, TypeScript, JavaScript, Tailwind CSS, Progressive Web Apps (PWA / Service Workers), React Native (Expo).</p><p><b>Media, Infra &amp; DevOps:</b> Docker &amp; Docker Compose, FFmpeg / DASH-HLS Processing, Linux (Debian/FreeBSD), Nginx, Caddy, Cloudflare Tunnel, PM2, Cron, Git &amp; GitHub Actions CI.</p></div></section>
     </div>
   </main>
 
