@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Miletape / Glenferdinza</title>
-  <meta name="description" content="A running tracker for Android. Distance, pace and your route on the map, with every run kept on the phone.">
+  <meta name="description" content="A running tracker for Android with its own music player. Distance, pace and your route on the map, and lyrics that follow the song.">
   <meta name="theme-color" content="#161616">
   <meta name="color-scheme" content="dark">
   <meta property="og:title" content="Miletape / Glenferdinza">
-  <meta property="og:description" content="A running tracker for Android. Distance, pace and your route on the map, with every run kept on the phone.">
+  <meta property="og:description" content="A running tracker for Android with its own music player. Distance, pace and your route on the map, and lyrics that follow the song.">
   <meta property="og:type" content="website">
 
   <link rel="icon" type="image/svg+xml" href="../../favicon.svg?v=12">
@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Serif:ital,wght@0,300;1,300&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/css/styles.css?v=25">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=26">
 </head>
 <body id="top">
   <a class="skip" href="#app-title">Skip to app</a>
@@ -39,7 +39,8 @@
       <div class="app-body app-body-top">
         <div>
           <h1 class="p-title" id="app-title">Miletape</h1>
-          <p class="p-desc">A running tracker for Android. It shows distance, pace and the route on the map while you run, pauses itself at a red light, and gets GPS ready before you start. No account and no ads, the base map of Indonesia ships inside the app, and every run stays on the phone. Written in plain Java with no libraries, about 6 MB.</p>
+          <p class="p-desc">A running tracker for Android. It shows distance, pace and the route on the map while you run, pauses itself at a red light, and gets GPS ready before you start. No ads, and the base map of Indonesia ships inside the app. Runs are saved on the phone, and signing in with Google to back them up to your own Drive is optional.</p>
+          <p class="p-desc">Music plays inside the app, online or from the phone. Lyrics light up as they are sung, also in a home screen widget, and songs saved on the phone can be picked to match your step rate. Written in plain Java with no libraries, about 6 MB.</p>
         </div>
         <div class="app-get">
           <a class="btn btn-accent" href="https://miletapeapp-web.vercel.app/" target="_blank" rel="noopener">Open website</a>
@@ -49,24 +50,36 @@
       </div>
       <div class="app-screens" tabindex="0" role="group" aria-label="App screens">
         <figure>
-          <img src="run.webp" width="720" height="1476" alt="Run screen: 0.41 km, current pace, average pace and the route line on the map">
+          <img src="run.webp?v=2" width="720" height="1476" alt="Run screen: 0.42 km, current pace, average pace, the song playing and the route line on the map">
           <figcaption>While running</figcaption>
         </figure>
         <figure>
-          <img src="summary.webp" width="720" height="1476" alt="Run summary: 0.89 km with the finished route, time, pace and calories">
+          <img src="lyrics.webp?v=2" width="720" height="1476" alt="Music player with lyrics: sung lines are bright, the next ones are dim">
+          <figcaption>Lyrics that follow the song</figcaption>
+        </figure>
+        <figure>
+          <img src="widget.webp?v=2" width="720" height="1476" alt="Home screen with the Miletape music widget showing the current lyric line">
+          <figcaption>Lyrics on the home screen</figcaption>
+        </figure>
+        <figure>
+          <img src="summary.webp?v=2" width="720" height="1476" alt="Run summary with the finished route, time, pace and calories">
           <figcaption>After the run</figcaption>
         </figure>
         <figure>
-          <img src="goals.webp" width="720" height="1476" alt="Goals tab with this week's targets and progress bars" loading="lazy">
+          <img src="replay.webp?v=2" width="720" height="1476" alt="Replay of a run on a tilted map with the route line" loading="lazy">
+          <figcaption>Route replay</figcaption>
+        </figure>
+        <figure>
+          <img src="goals.webp?v=2" width="720" height="1476" alt="Goals tab with this week's targets and progress bars" loading="lazy">
           <figcaption>Weekly goals</figcaption>
         </figure>
         <figure>
-          <img src="gps.webp" width="720" height="1476" alt="GPS sheet saying it is ready, accurate to 5 m" loading="lazy">
-          <figcaption>GPS check</figcaption>
+          <img src="map.webp?v=2" width="720" height="1476" alt="Home map with the Start button" loading="lazy">
+          <figcaption>Ready to start</figcaption>
         </figure>
         <figure>
-          <img src="map.webp" width="720" height="1476" alt="Home map with the Start button" loading="lazy">
-          <figcaption>Ready to start</figcaption>
+          <img src="backup.webp?v=2" width="720" height="1476" alt="Account and backup page with Google Drive backup turned on" loading="lazy">
+          <figcaption>Optional backup</figcaption>
         </figure>
       </div>
     </article>
