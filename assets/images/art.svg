@@ -27,6 +27,6 @@
   <!-- App logos, redrawn in the same line. Name them app-<name> -->
   <symbol id="app-lora" viewBox="0 0 96 96"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <rect x="1" y="1" width="94" height="94" rx="19" stroke-width="2" fill="currentColor" fill-opacity=".14"/><path transform="scale(.375)" stroke-width="14" d="M42 128C64.32 58 81.68 58 104 128C120.56 198 133.44 198 150 128C162.96 58 173.04 58 186 128C196.08 198 203.92 198 214 128"/></g></symbol>
-  <symbol id="app-jejak" viewBox="0 0 96 96"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+  <symbol id="app-miletape" viewBox="0 0 96 96"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <rect x="1" y="1" width="94" height="94" rx="19" stroke-width="2" fill="currentColor" fill-opacity=".14"/><g transform="translate(-6 -6)"><path stroke-width="5.5" d="M30,45 a11,11 0 1 1 22,0 a11,11 0 1 1 -22,0 C30,66 40,73 50,68 C60,63 58,50 67,50 C72,50 75,53 75.5,57.5"/><circle cx="41" cy="45" r="3" fill="currentColor" stroke="none"/><circle cx="74" cy="67" r="6" fill="currentColor" stroke="none"/></g></g></symbol>
 </svg>
